@@ -256,15 +256,33 @@ Espera-se a conclusão dos seguintes artefatos:
 
 O sucesso da solução será medido com base nos seguintes Critérios de Aceite definidos na Fase de Ideação:
 
-### Critérios de Aceite (CA) do Protótipo de Alta Fidelidade
+### Critérios de Aceite (CA) do Protótipo
 
 | ID | Público-Alvo | Critério de Aceite (CA) | Medida de Sucesso |
 | :--- | :--- | :--- | :--- |
 | **CA01** | Empreendedor (Maria) | Eficiência no Cadastro | O empreendedor deve conseguir concluir o cadastro inicial e a publicação do perfil em **menos de 5 minutos e 3 passos**. |
-| **CA02** | Cliente Local | Conexão Hiperlocal | O cliente deve conseguir localizar um serviço e iniciar a conversação via WhatsApp em no máximo 3 cliques a partir da tela inicial. |
-| **CA03** | Usabilidade (Geral) | Taxa de Sucesso na Tarefa | 70% dos usuários de teste devem conseguir completar as tarefas críticas (cadastro/busca/contato) no protótipo sem necessidade de ajuda ou intervenção. |
-| **CA04** | Usabilidade (Qualitativo) | Simplicidade da Interface | O Índice de Satisfação do Usuário  pós-teste deve registrar uma pontuação mínima que classifique o protótipo como de boa aceitabilidade/usabilidade. |
+| **CA02** | Cliente Local | Conexão Hiperlocal | Deve ser possível localizar um serviço e iniciar a conversação via WhatsApp em no máximo 3 cliques a partir da tela inicial. |
+| **CA03** | Usabilidade (Geral) | Taxa de Sucesso na Tarefa | Deve ser possível completar as tarefas críticas (cadastro/busca/contato) no protótipo intuitivamente. |
+| **CA04** | Usabilidade (Qualitativo) | Simplicidade da Interface | O Índice de Satisfação  pós-teste deve registrar uma pontuação mínima que classifique o protótipo como de boa usabilidade. |
 
 ---
 
 # 6 REFERÊNCIAS
+
+CNDL - CONFEDERAÇÃO NACIONAL DE DIRIGENTES LOJISTAS. Varejo de Proximidade: a ascensão das lojas de bairro. Disponível em: https://cndl.org.br/varejosa/varejo-de-proximidade-a-ascensao-das-lojas-de-bairro/#:~:text=O%20varejo%20de%20proximidade%20representa%20uma%20mudan%C3%A7a,brasileiro.%20As%20lojas%20de%20bairro%20oferecem%20conveni%C3%AAncia. Acesso em: 17 set. 2025.
+
+MORENO, Carlos. The 15-Minute City (Cidade de 15 Minutos). [S.l.: s.n.], [2020].
+
+NORMAN, Donald A. The Design of Everyday Things. New York: Basic Books, 2013.
+
+PIRES, Thiago de Souza. Hiperlocalismos e Comércio Figital: união de dois mundos em vista do desenvolvimento local. Dissertação (Mestrado em Desenvolvimento Local) – Programa de Pós-Graduação em Desenvolvimento Local, Universidade Católica Dom Bosco, Campo Grande, MS, 2025.
+
+PRIKLADNICKI, R.; WILLI, R.; MILANI, F. Métodos ágeis para desenvolvimento de software. Bookman Editora, 2014.
+
+ROGERS, David L. Transformação digital: repensando o seu negócio para a era digital. 1. ed. São Paulo: Autêntica Bussiness, 2017.
+
+SEBRAE. Confira as diferenças entre microempresa, pequena empresa e MEI. Disponível em: https://www.sebrae.com.br/sites/PortalSebrae/artigos/entenda-as-diferencas-entre-microempresa-pequena-empresa-e-mei,03f5438af1c92410VgnVCM100000b272010aRCRD. Acesso em: 14 set. 2025.
+
+SRNICEK, Nick. Capitalismo de Plataformas. 1. ed. Ciudad Autónoma de Buenos Aires: Caja Negra Editora, 2018.
+
+UNITED NATIONS BRASIL. Objetivos de Desenvolvimento Sustentável no Brasil. Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 13 set. 2025.
