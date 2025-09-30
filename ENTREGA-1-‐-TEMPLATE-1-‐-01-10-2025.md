@@ -25,15 +25,31 @@ Prof. Dra. Eliana P. Santos e Prof. Ma. Lauriana Paludo.
 
 ---
 
-## SUMÁRIO
+# SUMÁRIO
 
-1. INTRODUÇÃO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
-2. TRABALHOS CORRELATOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
-3. MATERIAIS E MÉTODOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
-4. CRONOGRAMA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
-5. RESULTADOS ESPERADOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
-6. REFERÊNCIAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+1. [INTRODUÇÃO](#1-introdução)
 
+2. [TRABALHOS CORRELATOS](#2-trabalhos-correlatos)
+
+3. [MATERIAIS E MÉTODOS](#3-materiais-e-métodos)
+   
+    3.1. [Aspectos Éticos e Alinhamento à Sustentabilidade](#31-aspectos-éticos-e-alinhamento-à-sustentabilidade)
+   
+     3.2. [Objetivos do Desenvolvimento Sustentável (ODS)](#32-objetivos-do-desenvolvimento-sustentável-ods)
+  
+    3.3. [Recursos e Tecnologias Necessárias](#33-recursos-e-tecnologias-necessárias)
+   
+    3.4. [Fases e Procedimentos Metodológicos](#34-fases-e-procedimentos-metodológicos)
+     
+    3.4.1. [Fase 1: Inspiração e Análise de Dados](#341-fase-1-inspiração-e-análise-de-dados)
+     
+    3.4.2. [Fase 2: Ideação e Prototipação](#342-fase-2-ideação-e-prototipação)
+
+4. [CRONOGRAMA](#4-cronograma)
+
+5. [RESULTADOS ESPERADOS](#5-resultados-esperados)
+
+6. [REFERÊNCIAS](#6-referências)
 ---
 
 ## RESUMO
