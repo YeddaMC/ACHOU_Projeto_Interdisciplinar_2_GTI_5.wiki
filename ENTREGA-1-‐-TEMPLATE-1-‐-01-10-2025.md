@@ -25,6 +25,8 @@ Prof. Dra. Eliana P. Santos e Prof. Ma. Lauriana Paludo.
 
 ---
 
+<a id="topo"></a>
+
 # SUMÁRIO
 
 1. [INTRODUÇÃO](#1-introdução)
@@ -58,6 +60,8 @@ Este trabalho apresenta o aplicativo ACHOU!, uma plataforma digital georreferenc
 
 Palavras-chave: geração de renda; economia local; comércio de proximidade; comércio de base; inclusão digital; mobilidade ativa; cidades de 15 minutos; sustentabilidade.
 
+[Voltar ao Sumário](#topo)
+
 ---
 
 # 1 INTRODUÇÃO
@@ -68,6 +72,8 @@ Quando se pensa em soluções para o comércio de base, a solução sempre passa
 
 Este trabalho apresenta o aplicativo ACHOU!, uma plataforma digital georreferenciada orientada principalmente pelos conceitos de economia de proximidade e de Cidades de 15 Minutos. O objetivo central é que microempreendedores e prestadores de serviços locais possam maximizar os benefícios da sua integração geográfica e operacional já existente neste modelo urbano-econômico. A solução, projetada sob a ótica da inclusão digital, é simples e acessível, atuando como um “portal de entrada” que simplifica a captação de clientes. A plataforma mantém o fluxo alinhado às ferramentas que os empreendedores já dominam, utilizando o WhatsApp para o contato final e a negociação, eliminando assim a curva de aprendizado. Diferente de um marketplace, o ACHOU! não realiza vendas diretas, mas sim conexões, transformando a distância de 15 minutos em vantagem competitiva e em um motor de desenvolvimento local. Ao destacar negócios acessíveis a poucos minutos de distância, a plataforma incentiva a mobilidade ativa e a sustentabilidade, fortalecendo o comércio de base e a fidelização da comunidade.
 
+[Voltar ao Sumário](#topo)
+
 ## JUSTIFICATIVA
 
 A economia global, impulsionada por grandes plataformas de e-commerce, tem apresentado desafios significativos para o pequeno empreendedor e para a sustentabilidade das comunidades locais. Este projeto se justifica pela LACUNA em prover soluções tecnológicas que sejam proporcionais à escala do VAREJO DE PROXIMIDADE. Para COMÉRCIO DE BASE, serviços de pequena escala, como ajustes em roupas, pequenos reparos, ou a venda de pães e bolos artesanais, a criação de um site com domínio próprio e a estrutura de um e-commerce tradicional exige altos custos e é desproporcional à natureza do negócio, cuja principal vantagem competitiva reside na proximidade. Por outro lado, plataformas de marketplace e entrega, embora ofereçam visibilidade, impõem modelos logísticos e taxas que se mostram inadequados. Mesmo quando o produto se encaixa bem aos modelos logísticos, a complexidade e as regras de uso dessas plataformas são, muitas vezes, uma barreira intimidadora para empreendedores que desejam se digitalizar.
@@ -75,6 +81,8 @@ A economia global, impulsionada por grandes plataformas de e-commerce, tem apres
 A solução proposta oferece um ponto de acesso facilitado à visibilidade online, eliminando a complexidade de um marketplace e os altos custos de um site próprio. Em termos práticos, o projeto responde à dor tanto do empreendedor (simplificando a prospecção) quanto do consumidor (oferecendo soluções fáceis e rápidas para produtos e serviços de proximidade). A motivação central é, portanto, inverter a dinâmica tecnológica, fazendo com que a plataforma se ajuste à prática e à simplicidade do pequeno negócio.
 
 Além de sua relevância econômica, fortalecendo o comércio local e promovendo a geração de renda, o projeto possui um alto impacto social e ambiental. Ao facilitar o acesso a negócios próximos, a solução contribui diretamente para a promoção de hábitos mais sustentáveis e uma vida urbana mais ativa, alinhada ao conceito de Cidades de 15 Minutos. Reduzindo a dependência de transportes massivos para deslocamentos, o sistema auxilia na diminuição da poluição e incentiva deslocamentos a pé ou de bicicleta. Dessa forma, a aplicação demonstra que pequenas ações de transformação digital hiperlocal podem contribuir para a construção de comunidades mais saudáveis, próximas e humanas, gerando reflexos ambientais e sociais mais amplos.
+
+[Voltar ao Sumário](#topo)
 
 ---
 
@@ -91,6 +99,8 @@ Para que seja eficiente, o empreendedor precisaria manter um site atualizado, um
 | **Pontos Fracos** | Limitação geográfica. | Altas taxas e comissões; Complexidade para pequenos negócios; Logística inadequada. | Altos custos de manutenção; Curva de aprendizado complexa. | Não é um funil de vendas (quebra de processo); Requer administração do atendimento em tempo real. | Requer administração do atendimento em tempo real. |
 | **Modelo de Negócio** | Foco na comunidade (muitas vezes gratuito). | Taxas sobre vendas ou mensalidade. | Assinatura ou taxas por serviço. | Publicidade (Ads) ou Gratuito. | **Serviços de valor agregado (subscrição por funcionalidades) na Fase 2.** |
 | **Diferencial** | Fortalecimento do senso de comunidade. | Promete agilidade na logística de entrega. | Autonomia e controle sobre a loja virtual. | Precisão e abrangência mundial. | **Simplicidade, inclusão e valorização da proximidade e de características já existentes nos modelos de negócio (WhatsApp).** |
+
+[Voltar ao Sumário](#topo)
 
 ---
 
@@ -236,6 +246,8 @@ A Fase 3 é a etapa de Validação do protótipo, preparando o projeto para o de
 
 **Extensão:** A entrega de valor à comunidade, alinhada ao caráter extensionista do projeto, se dará pela validação da solução com os empreendedores (Fase de Testes de Usabilidade) e pela entrega de materiais digitais de apoio (como guias ou *e-books* sobre os conceitos de Comércio Hiperlocal e Cidades de 15 Minutos). A divulgação da solução e do conhecimento será feita através de canais digitais do projeto, conforme o cronograma semestral da instituição e sob a coordenação da orientadora, cumprindo o papel de transferência de conhecimento e fortalecimento do comércio de base.
 
+[Voltar ao Sumário](#topo)
+
 ---
 
 # 4 CRONOGRAMA
@@ -258,6 +270,7 @@ O PII tem como foco o **Desenvolvimento do MVP (Produto Mínimo Viável)** do ap
 | | **Entrega Final do PII: MVP Operacional + Documentação Completa.** | Mês 3 (Fim) | PENDENTE |
 
 ---
+[Voltar ao Sumário](#topo)
 
 # 5 RESULTADOS ESPERADOS
 
@@ -281,6 +294,8 @@ O sucesso da solução será medido com base nos seguintes Critérios de Aceite 
 | **CA03** | Usabilidade (Geral) | Taxa de Sucesso na Tarefa | Deve ser possível completar as tarefas críticas (cadastro/busca/contato) no protótipo intuitivamente. |
 | **CA04** | Usabilidade (Qualitativo) | Simplicidade da Interface | O Índice de Satisfação  pós-teste deve registrar uma pontuação mínima que classifique o protótipo como de boa usabilidade. |
 
+[Voltar ao Sumário](#topo)
+
 ---
 
 # 6 REFERÊNCIAS
@@ -302,3 +317,5 @@ SEBRAE. Confira as diferenças entre microempresa, pequena empresa e MEI. Dispon
 SRNICEK, Nick. Capitalismo de Plataformas. 1. ed. Ciudad Autónoma de Buenos Aires: Caja Negra Editora, 2018.
 
 UNITED NATIONS BRASIL. Objetivos de Desenvolvimento Sustentável no Brasil. Disponível em: https://brasil.un.org/pt-br/sdgs. Acesso em: 13 set. 2025.
+
+[Voltar ao Sumário](#topo)
