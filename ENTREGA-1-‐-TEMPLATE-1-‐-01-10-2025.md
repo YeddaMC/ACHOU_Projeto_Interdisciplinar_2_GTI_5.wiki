@@ -27,12 +27,12 @@ Prof. Dra. Eliana P. Santos e Prof. Ma. Lauriana Paludo.
 
 ## SUMÁRIO
 
-1.  INTRODUÇÃO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
-2.  TRABALHOS CORRELATOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
-3.  MATERIAIS E MÉTODOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
-4.  CRONOGRAMA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
-5.  RESULTADOS ESPERADOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
-6.  REFERÊNCIAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+1. INTRODUÇÃO . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+2. TRABALHOS CORRELATOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+3. MATERIAIS E MÉTODOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+4. CRONOGRAMA . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+5. RESULTADOS ESPERADOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+6. REFERÊNCIAS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
 
 ---
 
@@ -165,12 +165,12 @@ O storyboard ilustra a jornada de transformação de Maria, desde a frustração
 
 ### 3.4.2 Fase 2: Ideação e Prototipação
 
-Esta etapa transforma os insights obtidos na Fase 1 (Inspiração) em uma solução tangível e testável, com foco em simplicidade e usabilidade para o pequeno empreendedor (Design Centrado no Usuário – DCU). O objetivo é refinar o conceito e criar o Protótipo de Alta Fidelidade que será validado, separando-o do MVP (que é o produto desenvolvido na próxima fase).
+Esta etapa transforma os *insights* obtidos na Fase 1 (Inspiração) em uma solução tangível e testável, com foco em simplicidade e usabilidade para o pequeno empreendedor (Design Centrado no Usuário – DCU). O objetivo é refinar o conceito e criar o Protótipo de Alta Fidelidade que será validado, separando-o do MVP (que é o produto desenvolvido na próxima fase).
 
-* **Técnicas de Ideação:** Serão utilizadas técnicas de criatividade e análise estruturada, como o Brainstorming de Soluções e a Matriz CSD (Certezas, Suposições e Dúvidas) para garantir que as funcionalidades priorizadas sejam aderentes ao contexto do comércio de base e de baixo risco técnico.
+* **Técnicas de Ideação:** Serão utilizadas técnicas de criatividade e análise estruturada, como o *Brainstorming* de Soluções e a Matriz CSD (Certezas, Suposições e Dúvidas) para garantir que as funcionalidades priorizadas sejam aderentes ao contexto do comércio de base e de baixo risco técnico.
 * **Protótipação do MVP:** Com base na Persona e no Mapa de Empatia, será criado o Protótipo de Alta Fidelidade no Quant-UX (ou similar). O protótipo atuará como a simulação completa da experiência de uso, servindo de guia exato para o desenvolvimento futuro.
 * **Roteiro de Testes:** Será elaborado o Roteiro de Testes de Usabilidade, definindo o cenário e as tarefas críticas do empreendedor no protótipo. Este roteiro incluirá os Critérios de Aceite, que serão os parâmetros de sucesso para a validação na Fase 3.
-* **Product Backlog e Planejamento:** Os requisitos validados e o Guia de Estilo servirão de base para o detalhamento e a priorização do Product Backlog (utilizando Kanban/Trello). Este backlog planeja o desenvolvimento futuro da Fase 2 em React Native/Firebase.
+* **Product Backlog e Planejamento:** Os requisitos validados e o Guia de Estilo servirão de base para o detalhamento e a priorização do *Product Backlog* (utilizando Kanban/Trello). Este *backlog* planeja o desenvolvimento futuro da Fase 2 em React Native/Firebase.
 
 #### Guia de Estilo (UI Design) - Identidade Visual
 
@@ -178,13 +178,13 @@ Esta etapa transforma os insights obtidos na Fase 1 (Inspiração) em uma soluç
 | :--- | :--- | :--- |
 | **Princípios Centrais** | Simplicidade e Confiança. | Garantir que a plataforma seja acessível (inclusiva) e intuitiva para usuários com baixa familiaridade tecnológica. |
 | **Paleta de Cores** | Cores neutras e profissionais (ex: tons de azul/verde) combinadas com cores de destaque claras e quentes (ex: amarelo/laranja). | As cores neutras transmitem segurança; as cores de destaque serão usadas **exclusivamente para os Botões de Ação (CTAs)**, direcionando o olhar do usuário. |
-| **Tipografia** | Fonte de alta legibilidade e limpa (sem serifa). Tamanho do texto grande. | Minimizar o esforço cognitivo e garantir a fácil leitura em dispositivos móveis, um fator chave de inclusão digital. |
+| **Tipografia** | Fonte de alta legibilidade e limpa (sem serifa). Tamanho do texto grande. | Garantir a fácil leitura em dispositivos móveis e a alta legibilidade, um fator chave de inclusão digital. |
 | **Elementos de Ação (CTA)** | Botões de ação (Call-to-Action) **grandes e óbvios**. | O foco é no uso do celular. O tamanho grande dos botões previne erros de toque e torna as ações imediatas. |
 | **Ícones** | Uso de ícones universais e conhecidos (casa, busca, perfil, **WhatsApp**). | Reduzir a curva de aprendizado e aproveitar a familiaridade da Persona Maria com o ícone do **WhatsApp** para a finalização do contato. |
 
 #### Descrição Estrutural e Fluxo do Protótipo de Alta Fidelidade
 
-A estrutura do protótipo visa validar o Core Business da plataforma: Localizar e Conectar, minimizando telas e passos de navegação.
+A estrutura do protótipo visa validar o *Core Business* da plataforma: Localizar e Conectar, minimizando telas e passos de navegação.
 
 **A. Fluxo do Empreendedor (Persona Maria) – Foco na Inclusão Digital**
 
@@ -193,7 +193,7 @@ O protótipo simulará o caminho para validar o Critério de Aceite: Cadastro em
 | Tela | Objetivo | Elementos Essenciais |
 | :--- | :--- | :--- |
 | **P1. Tela de Cadastro** | Apresentar o valor e iniciar o cadastro. | Título claro ("Seu panfleto digital"), campo Nome/Categoria, botão "Começar o Cadastro". |
-| **P2. Dados Hiperlocais** | Capturar endereço para a geolocalização do comércio. | **Campo de Endereço/Geolocalização**, campo de descrição dos serviços, campo de upload de foto. |
+| **P2. Dados Hiperlocais** | Capturar endereço para a geolocalização do comércio. | **Campo de Endereço/Geolocalização**, campo de descrição dos serviços, campo de *upload* de foto. |
 | **P3. Contato e Publicação** | Conectar a plataforma ao canal que a empreendedora já domina. | Campo principal para **Número de WhatsApp** (com validação e ícone), botão **"Finalizar e Publicar"**. |
 
 **B. Fluxo do Cliente (Consumidor Local) – Foco na Eficiência**
@@ -215,27 +215,31 @@ A Fase 3 é a etapa de Validação do protótipo, preparando o projeto para o de
 | **Taxa de Sucesso na Tarefa** | Medir a eficácia do design. | Usuários (empreendedores/clientes) conseguem completar tarefas críticas (Ex: cadastrar-se no app; encontrar a opção de contato) sem ajuda? |
 | **Tempo para Concluir a Tarefa** | Medir a eficiência do fluxo de usuário. | Tempo médio que o usuário leva para completar tarefas essenciais. (Ex: O cadastro deve levar menos de 5 minutos, conforme o Critério de Aceite). |
 | **Índice de Satisfação do Usuário (SUS)** | Medir a percepção de usabilidade. | Aplicação de um questionário curto após o teste de usabilidade para medir o quão simples e seguro o usuário percebeu o aplicativo. |
-| **Engajamento com o Conteúdo de Apoio** | Medir a utilidade da documentação. | Número de acessos aos materiais de apoio criados (ex: e-books sobre vendas, hiperlocalismo) que poderão ser disponibilizados como entrega de valor. |
-| **Taxa de Adesão ao Perfil Social** | Medir a presença digital da extensão. | Número de seguidores e taxa de interação (curtidas, comentários, compartilhamentos) nas redes sociais ou Landing Page do projeto ACHOU!. |
+| **Engajamento com o Conteúdo de Apoio** | Medir a utilidade da documentação. | Número de acessos aos materiais de apoio criados (ex: *e-books* sobre vendas, hiperlocalismo) que poderão ser disponibilizados como entrega de valor. |
+| **Taxa de Adesão ao Perfil Social** | Medir a presença digital da extensão. | Número de seguidores e taxa de interação (*curtidas*, comentários, compartilhamentos) nas redes sociais ou *Landing Page* do projeto ACHOU!. |
 
-**Extensão:** A entrega de valor à comunidade, alinhada ao caráter extensionista do projeto, se dará pela validação da solução com os empreendedores (Fase de Testes de Usabilidade) e pela entrega de materiais digitais de apoio (como guias ou e-books sobre os conceitos de Comércio Hiperlocal e Cidades de 15 Minutos). A divulgação da solução e do conhecimento será feita através de canais digitais do projeto, conforme o cronograma semestral da instituição e sob a coordenação da orientadora, cumprindo o papel de transferência de conhecimento e fortalecimento do comércio de base.
+**Extensão:** A entrega de valor à comunidade, alinhada ao caráter extensionista do projeto, se dará pela validação da solução com os empreendedores (Fase de Testes de Usabilidade) e pela entrega de materiais digitais de apoio (como guias ou *e-books* sobre os conceitos de Comércio Hiperlocal e Cidades de 15 Minutos). A divulgação da solução e do conhecimento será feita através de canais digitais do projeto, conforme o cronograma semestral da instituição e sob a coordenação da orientadora, cumprindo o papel de transferência de conhecimento e fortalecimento do comércio de base.
 
 ---
 
 # 4 CRONOGRAMA
 
-O cronograma a seguir detalha as atividades previstas para o Projeto Interdisciplinar I (PI) e as entregas futuras para o Projeto Interdisciplinar II (PII) e Projeto Interdisciplinar III (PIII).
+O PII tem como foco o **Desenvolvimento do MVP (Produto Mínimo Viável)** do aplicativo ACHOU! (React Native / Firebase), com base no Protótipo de Alta Fidelidade e no *Product Backlog* definidos na fase anterior (PI).
 
-| Fase | Atividade / Entrega | Semestre |
-| :--- | :--- | :--- |
-| **PI (Atual)** | Pesquisa e Análise (Fase 1: Entrevistas, Persona, Storyboard, Mapa de Empatia) | [[MÊS/ANO INÍCIO]] |
-| **PI (Atual)** | **Protótipo de Alta Fidelidade** (Fase 2: Ideação, UI/UX, Estrutura de Telas no Quant-UX) | [[MÊS/ANO ATUAL]] |
-| **PI (Atual)** | Roteiro de Testes e **Product Backlog** Inicial | [[MÊS/ANO ATUAL]] |
-| **PI (Atual)** | Entrega Final do Projeto Interdisciplinar I (Documento ABNT) | [[MÊS FINAL PI]] |
-| **PII (Futura)** | Desenvolvimento do **MVP** (Minimum Viable Product - React Native/Firebase) | [[PRÓXIMO SEMESTRE]] |
-| **PII (Futura)** | Testes de Usabilidade e Coleta de Dados (Alpha/Beta Testing) | [[PRÓXIMO SEMESTRE]] |
-| **PII (Futura)** | Entrega Final (MVP, Apresentação e Relatório Final) | [[FIM PII]] |
-| **PIII (Futura)** | Plano de Negócio e Empreendedorismo | [[PIII]] |
+| Fase | Atividade / Entrega | Mês Estimado (PII) | Estado |
+| :--- | :--- | :--- | :--- |
+| **A. Modelagem e Refinamento** | Revisão e Formalização dos Requisitos Funcionais e Não Funcionais (RF/RNF). | Mês 1 (Início) | PENDENTE |
+| | Criação do Diagrama de Casos de Uso Final (UML) e Diagramas de Sequência para Fluxos Críticos. | Mês 1 | PENDENTE |
+| | Modelagem do Banco de Dados (Diagrama de Classes e Estrutura Firebase) para as funcionalidades do MVP. | Mês 1 | PENDENTE |
+| **B. Desenvolvimento (Implementação do MVP)** | Configuração do Ambiente de Desenvolvimento (React Native, dependências, Firebase). | Mês 1 | PENDENTE |
+| | Desenvolvimento do Front-end: Implementação da interface do usuário (UI) seguindo o Guia de Estilo e o Protótipo (Telas de Busca e Perfil do Comércio). | Mês 2 (Início) | PENDENTE |
+| | Desenvolvimento do Back-end: Configuração das funções de geolocalização e persistência de dados (Firebase). | Mês 2 | PENDENTE |
+| | Implementação do Core Business: Função de **conexão direta com o WhatsApp** (Botão CTA). | Mês 2 | PENDENTE |
+| **C. Testes e Validação** | Testes de Unidade e Integração (Desenvolvedores) para garantir o fluxo de cadastro e busca. | Mês 3 (Início) | PENDENTE |
+| | Testes de Aceitação do Usuário (UAT): Aplicação do Roteiro de Testes com empreendedores locais (Testes de Caixa Preta e Usabilidade). | Mês 3 (Meio) | PENDENTE |
+| **D. Encerramento e Entrega** | Correção de *Bugs* e Ajustes Finais no MVP com base nos resultados dos testes. | Mês 3 (Meio) | PENDENTE |
+| | Elaboração e Formatação do Relatório Técnico Final do PII. | Mês 3 (Fim) | PENDENTE |
+| | **Entrega Final do PII: MVP Operacional + Documentação Completa.** | Mês 3 (Fim) | PENDENTE |
 
 ---
 
@@ -250,4 +254,17 @@ Espera-se a conclusão dos seguintes artefatos:
 * Roteiro de Testes de Usabilidade: Plano detalhado para a validação do protótipo com o público-alvo (empreendedores locais).
 * Product Backlog Inicial: Lista priorizada de requisitos validados para orientar o desenvolvimento do MVP.
 
-O sucesso da solução será medido com base nos
+O sucesso da solução será medido com base nos seguintes Critérios de Aceite definidos na Fase de Ideação:
+
+### Critérios de Aceite (CA) do Protótipo de Alta Fidelidade
+
+| ID | Público-Alvo | Critério de Aceite (CA) | Medida de Sucesso |
+| :--- | :--- | :--- | :--- |
+| **CA01** | Empreendedor (Maria) | Eficiência no Cadastro | O empreendedor deve conseguir concluir o cadastro inicial e a publicação do perfil em **menos de 5 minutos e 3 passos**. |
+| **CA02** | Cliente Local | Conexão Hiperlocal | O cliente deve conseguir localizar um serviço e iniciar a conversação via WhatsApp em no máximo 3 cliques a partir da tela inicial. |
+| **CA03** | Usabilidade (Geral) | Taxa de Sucesso na Tarefa | 70% dos usuários de teste devem conseguir completar as tarefas críticas (cadastro/busca/contato) no protótipo sem necessidade de ajuda ou intervenção. |
+| **CA04** | Usabilidade (Qualitativo) | Simplicidade da Interface | O Índice de Satisfação do Usuário  pós-teste deve registrar uma pontuação mínima que classifique o protótipo como de boa aceitabilidade/usabilidade. |
+
+---
+
+# 6 REFERÊNCIAS
