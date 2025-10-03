@@ -1,4 +1,7 @@
+
+
 # PLANO DE MARKETING DO APLICATIVO ACHOU!
+
 **Orientação do Plano de Marketing** | Professora Mestra Edna Wojciechowski |
 
 ## 1. Análise e Fundamentação (O "Onde Estamos")
@@ -39,6 +42,11 @@
 | Adesão de Empreendedores Locais | Microempreendedores Locais (A "Maria") | Ação Hiperlocal: Contato com comerciantes da região. | Material de Inclusão: Com foco em 3 passos simples para o cadastro (alinhado ao Critério de Aceite CA01) e no cerscimento e potencial do comercio de proximadade. Vídeos tutoriais simples (uso do celular) e Landing Page com a Proposta de Valor. |
 | Adesão de Clientes | Consumidores Locais (Moradores do Bairro) | Mídias Digitais Georreferenciadas: Campanhas de geolocalização (*geofencing*) no Facebook/Instagram, focando na mensagem de conveniencia, praticidade e eficiencia. | Anúncios Digitais (segmentados para o raio de 15 minutos), Conteúdo sobre Cidades de 15 Minutos e a importância da vida ativa e da diminuiçao dos impactos da gentrificação. |
 | Relacionamento e Retenção | Ambos os Públicos | Marketing de Conteúdo: Publicação constante em blog/redes sociais e newsletters informativas. | Postagens de engajamento nas Redes Sociais. |
+
+##4 Orçamento e Cronograma (Execução e Recursos)
+
+
+##5 Cronograma de Lançamento (Gantt Simplificado)
 
 ### Referências Bibliográficas e Metodológicas
 
