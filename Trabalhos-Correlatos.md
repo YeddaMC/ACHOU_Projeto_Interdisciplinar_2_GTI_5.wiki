@@ -1,0 +1,17 @@
+# 2 TRABALHOS CORRELATOS 
+
+Analisar trabalhos correlatos é fundamental para posicionar a proposta do aplicativo ACHOU! no ecossistema tecnológico, diferenciando-o de soluções existentes e validando sua abordagem inovadora para o varejo de proximidade. Observa-se que o mercado digital oferece majoritariamente soluções transacionais de grande escala, que impõem complexidade, e diretórios locais digitais, que carecem de um funil de vendas eficiente. A jornada que o cliente percorre, desde o momento em que descobre um negócio até o momento em que realiza a compra, é geralmente quebrada antes que a conversão se realize no contexto dos pequenos comércios de bairro. Por exemplo, em uma das ações possíveis, o usuário procura no Google Maps, encontra um armarinho próximo e clica em "Website". Se um Website não existir ou se existindo estiver desatualizado, o cliente é forçado a começar a busca novamente, quebrando a jornada.
+
+Para que seja eficiente, o empreendedor precisaria manter um site atualizado, um sistema de contato ativo e, idealmente, um sistema de vendas robusto. Para os comércios locais, isso é caro, complexo e consome tempo de operação. Sem um funil claro, o empreendedor não consegue medir ou gerenciar os contatos. O cliente que consultou o mapa mas não conseguiu comunicar-se é um lead perdido. O presente trabalho se posiciona na fronteira entre o físico e o digital na intersecção da **inclusão digital** com a eficiência do comércio hiperlocal, conforme detalhado na tabela comparativa abaixo.
+
+| Critério de Análise | Aplicativos de Bairro | Marketplaces de Pequenos Negócios | Plataformas de E-commerce sob medida | Diretórios de Busca e Mapeamento (Ex.: Google Maps) | ACHOU! |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| **Foco Principal** | Conexão entre vizinhos e comunidade. | Transação de vendas e entrega. | Criação de loja virtual profissional. | Informação geográfica, rotas e dados cadastrais. | Conexão simples entre consumidor e comércio de proximidade. |
+| **Pontos Fortes** | Apoio local. | Comodidade de compras sem deslocamento. | Autonomia total para o empreendedor. | Ampla base de usuários; Precisão do georreferenciamento. | Adaptado ao modo de operar do empreendedor. Melhora do fluxo entre etapas do funil de vendas (Descoberta → Consideração → Conversão). |
+| **Pontos Fracos** | Limitação geográfica. | Altas taxas e comissões; Complexidade para pequenos negócios; Logística inadequada. | Altos custos de manutenção; Curva de aprendizado complexa. | Não é um funil de vendas (quebra de processo); Requer administração do atendimento em tempo real. | Requer administração do atendimento em tempo real. |
+| **Modelo de Negócio** | Foco na comunidade (muitas vezes gratuito). | Taxas sobre vendas ou mensalidade. | Assinatura ou taxas por serviço. | Publicidade (Ads) ou Gratuito. | Serviços de valor agregado (subscrição por funcionalidades) na Fase 2. |
+| **Diferencial** | Fortalecimento do senso de comunidade. | Promete agilidade na logística de entrega. | Autonomia e controle sobre a loja virtual. | Precisão e abrangência mundial | Simplicidade, inclusão e valorização da proximidade e de características já existentes nos modelos de negócio (WhatsApp). |
+
+
+
+---
