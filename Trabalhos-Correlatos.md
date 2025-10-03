@@ -1,4 +1,4 @@
-# 2 TRABALHOS CORRELATOS 
+#  TRABALHOS CORRELATOS 
 
 Analisar trabalhos correlatos é fundamental para posicionar a proposta do aplicativo ACHOU! no ecossistema tecnológico, diferenciando-o de soluções existentes e validando sua abordagem inovadora para o varejo de proximidade. Observa-se que o mercado digital oferece majoritariamente soluções transacionais de grande escala, que impõem complexidade, e diretórios locais digitais, que carecem de um funil de vendas eficiente. A jornada que o cliente percorre, desde o momento em que descobre um negócio até o momento em que realiza a compra, é geralmente quebrada antes que a conversão se realize no contexto dos pequenos comércios de bairro. Por exemplo, em uma das ações possíveis, o usuário procura no Google Maps, encontra um armarinho próximo e clica em "Website". Se um Website não existir ou se existindo estiver desatualizado, o cliente é forçado a começar a busca novamente, quebrando a jornada.
 
