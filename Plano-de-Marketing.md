@@ -43,11 +43,56 @@
 | Adesão de Clientes | Consumidores Locais (Moradores do Bairro) | Mídias Digitais Georreferenciadas: Campanhas de geolocalização (*geofencing*) no Facebook/Instagram, focando na mensagem de conveniencia, praticidade e eficiencia. | Anúncios Digitais (segmentados para o raio de 15 minutos), Conteúdo sobre Cidades de 15 Minutos e a importância da vida ativa e da diminuiçao dos impactos da gentrificação. |
 | Relacionamento e Retenção | Ambos os Públicos | Marketing de Conteúdo: Publicação constante em blog/redes sociais e newsletters informativas. | Postagens de engajamento nas Redes Sociais. |
 
-##4 Orçamento e Cronograma (Execução e Recursos)
+### 4.1. Alocação de Esforço (O "Onde Investiremos o Trabalho")
 
+| Categoria de Esforço | Detalhamento da Ação | % Esforço Estimado | Justificativa e Conceito (SMART) |
+| :--- | :--- | :---: | :--- |
+| Desenvolvimento do Produto (APK + Link) | Foco na codificação do APK (React Native) e na criação do Link Estático simples (ferramenta de leitura de dados do Firebase). | 50% | Otimização do tempo via Firebase (BaaS), concentrando a codificação no front-end e na interface do usuário. |
+| Aquisição e Distribuição (Praça) | Cadastro de no mínimo 20 empreendedores e distribuição direta do Link Estático/APK para o Grupo de Confiança (Consumidor). | 35% | Esforço máximo na logística de instalação do APK para os empreendedores e na garantia da primeira interação no grupo controlado. |
+| Análise e Gestão (Controle) | Tempo dedicado à coleta de Feedback qualitativo e à preparação dos Relatórios de Performance (KPIs), focado nas falhas de instalação e usabilidade do APK. | 15% | Validação da usabilidade do APK na mão do empreendedor e a eficácia do Link estático. |
+| TOTAL | Alocação total do tempo para a fase de MVP (4 meses) | 100% | |
 
-##5 Cronograma de Lançamento (Gantt Simplificado)
+---
+
+### 4.2. Gráfico de Gantt do Cronograma de Lançamento (MVP - 10 Semanas)
+
+| Semana | 1. Preparação e Materiais (Promoção) | 2. Aquisição de Oferta (Praça - Empreendedores) | 3. Lançamento/Demanda (Praça/Promoção - Consumidor) | 4. Avaliação e KPIs (Controle) |
+| :---: | :---: | :---: | :---: | :---: |
+| 1 | ███ | | | |
+| 2 | ███ | | | |
+| 3 | ███ | ███ | | |
+| 4 | ███ | ███ | | |
+| 5 | | ███ | ███ | |
+| 6 | | ███ | ███ | |
+| 7 | | ███ | ███ | |
+| 8 | | ███ | ███ | |
+| 9 | | | ███ | ███ |
+| 10 | | | ███ | ███ |
+
+---
+## 5. Controle e Avaliação
+
+### 5.1. Metas e Indicadores de Desempenho (KPIs)
+
+| Objetivo Tático | Indicador-Chave (KPI) | Meta SMART | Conceito Detalhado |
+| :--- | :--- | :--- | :--- |
+| Aquisição de Oferta (Empreendedor) | Número de Empreendedores Ativos (Maria F.) | Meta: Cadastrar 25 empreendedores ativos no bairro piloto. | Viabilidade: Medido por cadastro finalizado. T (Time-bound): Prazo de 3 meses. |
+| Validação da Demanda (Consumidor) | Registro de Utilidade (Cliques no Botão "Foi Útil") | Meta: Gerar 25 Registros de Utilidade no Firebase. | Prova de Valor Automática: Substitui o analytics de cliques. O consumidor confirma ativamente a utilidade do catálogo, o sistema usa o Firebase para a contagem. |
+| Saúde do Produto | Taxa de Retenção de Empreendedores | Meta: Manter 80% dos 10 empreendedores ativos após 4 meses de uso. | Sustentabilidade: Garante que o painel de gestão (APK) e o Link Estático (Catálogo) estão entregando valor a longo prazo. |
+
 
 ### Referências Bibliográficas e Metodológicas
 
 * SEBRAE. **Como Fazer um Plano de Marketing**. Disponível em: `https://sebrae.com.br/sites/PortalSebrae/artigos/como-fazer-um-plano-de-marketing,aa74b6ca7f5e3810VgnVCM100000d701210aRCRD`. Acesso em: 02 de outubro de 2025.
+
+## 6. Observação e Justificativa Estratégica
+
+### OBSERVAÇÂO - Adaptação Web - Mitigação de Riscos
+
+Na Fase 2, visando a otimização do cronograma e a mitigação do risco de sobrecarga de desenvolvimento (Matriz de Riscos), uma possibilidade é a adoçaõ de uma arquitetura Serverless baseada em Back-end como Serviço (BaaS), utilizando [Firebase]. Esta escolha estratégica elimina o desenvolvimento customizado da API, permitindo que o esforço de codificação seja integralmente concentrado na aplicação mobile (APK em React Native) e, simultaneamente, garante a prova de conceito de um Back-end Funcional e Compartilhado para o Link Estático de validação de mercado, conforme exigido nos Critérios de Aceite.
+
+O Firebase (Back-end as a Service - BaaS). Essa estratégia transforma seu Back-end em um serviço compartilhado e pré-construído, minimizando o tempo de desenvolvimento e maximizando o foco na aplicação em React Native.
+
+Utilizar um serviço de banco de dados na nuvem, como o Firebase, que atua como um único ponto central de armazenamento e gerenciamento de dados, acessível pela internet. A aplicação móvel (APK), usada para cadastrar o empreendimento, conecta-se diretamente a este serviço na nuvem para salvar as informações, como as ofertas cadastradas. Paralelamente, a página web simples (o Link Estático), acessada pelo consumidor, conecta-se exatamente ao mesmo ponto central para ler e puxar os dados mais recentes em tempo real, exibindo-os na tela. Desta forma, o banco de dados é um recurso compartilhado que serve ambas as plataformas otimizandoo tempo necessário para desenvolvimento, pois será necessario construir o Back-end uma única vez.
+
+O principal objetivo do Link Estático é garantir que os 25 empreendedores tenham uma conexão real com o consumidor mesmo enquanto o app não estiver disponível na play store.
