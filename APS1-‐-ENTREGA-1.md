@@ -4,7 +4,7 @@
 
 **YEDDA MARIA CARVALHAIS**
 
-# ACHOU!
+# ACHOU! - Plataforma digital georreferenciada voltada para a econoia de proximidade.
 
 PINHAIS
 2025
@@ -13,7 +13,8 @@ PINHAIS
 
 **YEDDA MARIA CARVALHAIS**
 
-# ACHOU!
+# ACHOU! - Plataforma digital georreferenciada voltada para a econoia de proximidade.
+
 
 Projeto apresentado à disciplina de Projeto
 Interdisciplinar I, do curso de Gestão da
@@ -26,9 +27,10 @@ Santos e Prof. Ma. Lauriana Paludo.
 PINHAIS
 2025
 
-<a id="topo"></a>
+
 
 ---
+<a id="topo"></a>
 
 # SUMÁRIO
 
