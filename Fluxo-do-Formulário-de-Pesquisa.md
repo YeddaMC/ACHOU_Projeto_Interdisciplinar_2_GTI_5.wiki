@@ -1,4 +1,4 @@
-# Wireframe: Fluxo do Formulário de Pesquisa (ASCII Markdown Otimizado)
+# Wireframe: Fluxo do Formulário de Pesquisa 
 
 # 1. Fluxo Comum (Telas 1, 2, 4)
 
@@ -48,7 +48,7 @@
 
 #### **Tela 3A: Questionário Empreendedor**
 
-*(Mantido inalterado conforme a sua última revisão)*
+
 
 +----------------------------------------+
 |                                        |
@@ -86,11 +86,11 @@
 |    você a usaria para se conectar com  |
 |    seus clientes locais? ( )S / ( )N 
   |
-| 8. A falta de tempo ou de conhecimento |
-|    técnico é a principal dificuldade   |
-|    para o seu negócio usar mais tecnologia?|
+| 8. Você considera as plataformas de  |
+|    e commerce complexas? (contato com|
+|    clientes/envios/pagamentos)       |
 | [Escala 0-5]  
-                         |
+
 | 9. Você acredita que a melhoria da     |
 |    experiência presencial (física)     |
 |    é tão importante quanto a venda online?|
@@ -98,19 +98,28 @@
                        |
 | 10. Você considera que o atendimento   |
 |     personalizado (próximo e direto)   |
-|     é um diferencial do seu negócio?|
-| [Escala 0-5]   
-                        |
-| 11. A fidelização de clientes          |
-|     recorrentes da região próxima é    |
-|     crucial para o crescimento do seu negócio?|
+|     é um diferencial do seu negócio?   |
+| [Escala 0-5]                           |
+                        
+| 11. A fidelização de clientes que      |
+|    moram ou trabalham nas proximidades |
+|    é importante para o crescimento     |
+|    do seu negócio?                     |
 | [Escala 0-5]                           |
 |                                        |
-| --- ABERTA (Palavras-Chave) ------------|
-| 12. Qual o seu MAIOR DESAFIO hoje em   |
-|     relação a vendas e divulgação para |
-|     o público da sua região/bairro?    |
-| [Campo de Texto Livre]                 |
+
+| |--- Múltipla Escolha (Marque até 3) ----|
+| 12. Qual o seu maior desafio hoje em     |
+|     relação a vendas e divulgação para   |
+|     o público da sua região/bairro?      |
+|     (Por favor marque 3 opções)          |
+|     [ ] Falta de tempo para gerenciar redes sociais/apps|
+|     [ ] Custo alto das plataformas de vendas/anúncios. |
+|     [ ] Complexidade das plataformas de vendas. |
+|     [ ] Dificuldade em atrair clientes da região próxima|
+|     [ ] Falta de conhecimento técnico (não sei como usar a tecnologia)|
+|     [ ] Concorrência com grandes empresas e e-commerces |
+|     [ ] Outro (Especifique): [Campo de Texto Curto] |                |
 |                                        |
 |     +----------------------------+     |
 |     |   ENVIAR E FINALIZAR       |     | 
@@ -130,7 +139,7 @@
 |                                        |
 | --- QNT (Sim/Não ou Escala 0-5) -------|
 | 2. Qual o seu nível de preferência por |
-|    comprar e usar serviços PRÓXIMOS à  |
+|    comprar e usar serviços próximos à  |
 |    sua casa/trabalho? [Escala 0-5]     |
 | 3. Você usa o celular (WhatsApp/Redes) |
 |    para se comunicar ou fazer pedidos  |
@@ -150,28 +159,35 @@
 | ---- QLT (Sim/Não ou Escala 0-5) -------|
 | 7. Poder resolver suas necessidades no |
 |    bairro (proximidade) gera para você |
-|    economia de TEMPO e ESFORÇO? [Escala 0-5]|
-| 8. A CONFIANÇA no comerciante local e o|
-|    ATENDIMENTO personalizado influenciam|
+|    economia de tempo ? [Escala 0-5]|
+| 8. A confiança no comerciante local e o|
+|    atendimento personalizado influenciam|
 |    sua decisão de comprar e voltar mais|
 |    vezes? [Escala 0-5]                 |
 | 9. Para você, pesa mais na decisão de  |
-|    compra: o PREÇO OU a AGILIDADE/     |
-|    QUALIDADE do serviço/atendimento?   |
-|    ( ) Preço ( ) Agilidade/Qualidade/Atendimento|
+|    compra: o preço ou agilidade na resolução |
+|    da sua necessidade?                 |
+|    ( ) Preço ( ) Agilidade             |
 | 10. Você valoriza serviços que ajudam a|
 |     reduzir a poluição (menos carros   |
 |     circulando)? [Escala 0-5]          |
-| 11. A facilidade de compra e           |
-|     comunicação (como via WhatsApp)    |
-|     faria você COMPRAR MAIS vezes no   |
+| 11. A facilidade de compra e acesso    |
+|     faria você comprar mais vezes no   |
 |     comércio do bairro? [Escala 0-5]   |
 |                                        |
-| --- ABERTA (Palavras-Chave) ------------|
-| 12. Sua MAIOR NECESSIDADE de produto ou|
-|     serviço que não é bem atendida no  |
-|     seu bairro:                        |
-| [Campo de Texto Livre]                 |
+|--- Múltipla Escolha (Marque até 3) ----|
+| 12. Quais fatores te fazem decidir por |
+|     opções de comércio ou serviço      |
+|     próximos ao invés de longos        |
+|     deslocamentos ou compras online?   |
+|     (Marque no máximo 3 opções)        |
+|     [ ] Economia de tempo e esforço    |
+|     [ ] Economia de custos (combustível, passagem, estacionamento)|
+|     [ ] Atendimento e confiança pessoal (conhecer o dono/vendedor)|
+|     [ ] Agilidade (ter o produto/serviço na hora) |
+|     [ ] Poder ver e tocar o produto antes da compra|
+|     [ ] Possibilidade de fazer caminhadas ou andar de bicicleta|
+|     [ ] Outro (Especifique): [Campo de Texto Curto] |                |
 |                                        |
 |     +----------------------------+     |
 |     |   ENVIAR E FINALIZAR       |     | 
