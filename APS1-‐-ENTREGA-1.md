@@ -4,7 +4,7 @@
 
 **YEDDA MARIA CARVALHAIS**
 
-# ACHOU! - Plataforma digital georreferenciada voltada para a econoia de proximidade.
+# ACHOU! - Plataforma digital georreferenciada voltada para a economia de proximidade.
 
 PINHAIS
 2025
