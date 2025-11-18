@@ -1,0 +1,10 @@
+### Mapa de Empatia (Baseado na Persona Maria)
+
+| Quadrante | Descrição | Implicações para o Design do app ACHOU! |
+| :--- | :--- | :--- |
+| **DIZ** | "O movimento está fraco. Pensei em fazer uns panfletos." / "O WhatsApp eu uso todos os dias." | O design deve traduzir o conceito de panfleto ou lista de serviços para um formato digital simples e focar no *call-to-action* direto para o WhatsApp. |
+| **PENSA** | "Vender online é muito complicado, burocrático, e eu não tenho tempo para isso." / “Não sei ser blogueira.” / "Os moradores mais antigos do bairro já me conhecem." | O processo de cadastro e divulgação deve ser extremamente rápido, intuitivo e o design deve valorizar a proximidade e a credibilidade local. |
+| **VÊ** | Vê as plataformas de e-commerce como um sistema de regras confuso (risco de erro, perda financeira, bloqueio). / Vê que seu trabalho principal não é um tipo de serviço que pode ser prestado a distância. | A interface não deve se parecer com um *marketplace* complexo. Deve ser simples e direta, com foco em localização e reforçando a conveniência do serviço próximo. |
+| **OUVE** | Ouve a família dizendo que ela "precisa se modernizar". | A ferramenta deve oferecer uma modernização prática, não uma transformação complexa de seu negócio. |
+| **SENTE** | Frustração com a complexidade da tecnologia. Medo de ser penalizada. Alívio/Confiança ao ver que pode usar o WhatsApp. | O design deve transmitir segurança e simplicidade. As funcionalidades principais devem estar de acordo com o contexto e capacidades do usuário. |
+| **FAZ** | Vende principalmente por "boca a boca". Usa o celular apenas para tirar fotos e se comunicar. | A ação de cadastro deve ser focada em uso das funcionalidades básicas do celular e preenchimento de campos curtos, replicando a facilidade de um perfil social. |
