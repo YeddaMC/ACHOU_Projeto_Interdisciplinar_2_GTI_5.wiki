@@ -8,7 +8,7 @@
 | | | | | Backend Auth (Firebase): 15h (Integração do firebase.auth() para Login/Cadastro - REF01/CU01/CU02) | ◻ Lógica de Auth Core funcional. |
 | | | | | **[ENTREGA 1]** | |
 | **2** | Semana 5-8 | 60h / 15h | **Segurança, BD Firestore & Gestão Pessoal** | Criação do BD (Firestore): 15h (Estrutura da Collection Conta_Usuario, Regras de Segurança). | ◻ Coleção Conta_Usuario (Firestore) criada. |
-| | | | | Segurança Core: 15h (Garantir TLS/HTTPS RNF-SEG02 e Regras de Leitura/Escrita). | ◻ Regras de BD (Segurança) definidas. |
+| | | | | Segurança Core: 15h (Regras de Leitura/Escrita). | ◻ Regras de BD (Segurança) definidas. |
 | | | | | Gestão de Conta: 15h (Atualização de dados, Exclusão lógica/física). | ◻ Funções de atualizarDados() prontas. |
 | | | | | **[ENTREGA 2]** | |
 | **3** | Semana 9-12 | 60h / 15h | **Core Business: Cadastro Empreendedor (Perfil_Negocio)** | Criação BD (Perfil_Negocio): 15h (Coleção, Regras de unicidade FK idUsuario). | ◻ Coleção Perfil_Negocio (Firestore) criada. |
