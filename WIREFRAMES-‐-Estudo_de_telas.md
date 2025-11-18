@@ -10,9 +10,7 @@ Total de Telas Únicas: T1, T2, T3, T4, T5, T6, T7, T8, T9.
 
 O total é de **9 Telas**.
 
-# 1. Wireframes do Protótipo (Modelo Final T1 - T9) com Retorno
-
-## Fluxo 1: Acesso Inicial, Busca e Detalhes
+________________________________________________________________________________________
 
 #### **TELA 1: Tela Inicial / Busca (Home)**
 +----------------------------------------+
@@ -24,7 +22,7 @@ O total é de **9 Telas**.
 |        [ÁREA DO MAPA COM PINOS]        |
 |----------------------------------------|
 |                                        |
-|  [CARD: Nome Negócio raio 1,5 km]       | (Clique -> T4)
+|  [CARD: Nome Negócio raio 1,5 km]       |
 |  [DESCRIÇÃO CURTA]                     |
 |----------------------------------------|
 |                                        |
@@ -32,13 +30,13 @@ O total é de **9 Telas**.
 |  [HEADER: Login (-> T3)]               |
 +----------------------------------------+
 
-#### **TELA 2: CADASTRO SIMPLES (Para Todos)**
+#### **TELA 2: CADASTRO SIMPLES**
 +----------------------------------------+
 |                                        |
 |  ←          Criar Minha Conta          |
 |                                        |
 |  Nome: ____________________________    |
-|  CPF: _____________________________    | (Validável)
+|  CPF: _____________________________    |
 |  Data de Nascimento: ______________    |
 |  E-mail: __________________________    |
 |  Senha: ___________________________    |
@@ -47,13 +45,13 @@ O total é de **9 Telas**.
 |  [ ] Aceito Termos e Políticas (T9)    |
 |                                        |
 |     +----------------------------+     |
-|     |        Criar Conta         |     | (Sucesso -> T3: Login)
+|     |        Criar Conta         |     |
 |     +----------------------------+     |
 |                                        |
 |     [Já tenho conta (Link -> T3)]      |
 +----------------------------------------+
 
-#### **TELA 3: LOGIN (Acesso à Conta)**
+#### **TELA 3: LOGIN**
 +----------------------------------------+
 |                                        |
 |  ←                Login                |
@@ -62,7 +60,7 @@ O total é de **9 Telas**.
 |  Senha: ___________________________    |
 |                                        |
 |     +----------------------------+     |
-|     |          Entrar            |     | (Sucesso -> Retorna à tela de origem)
+|     |          Entrar            |     |
 |     +----------------------------+     |
 |                                        |
 |     [Criar Minha Conta (Link -> T2)]   |
@@ -80,15 +78,13 @@ O total é de **9 Telas**.
 |  Horário: Seg-Sex 09h-18h              |
 |     +----------------------------+     |
 |     |     Ligar / WhatsApp       |     |
-|     +----------------------------+     | (Se Deslogado -> T3 Login)
+|     +----------------------------+     |
 |     +----------------------------+     |
 |     |       Traçar Rota           |     |
 |     +----------------------------+     |
 |                                        |
-|  [Botão Favoritar]                     | (Se Deslogado -> T3 Login)
+|  [Botão Favoritar]                     |
 +----------------------------------------+
-
-## Fluxo 2: Gestão de Conta e Anúncios (RBAC)
 
 #### **TELA 5: PERFIL PESSOAL (CRUD Pessoal)**
 +----------------------------------------+
@@ -104,7 +100,7 @@ O total é de **9 Telas**.
 |  +---------------------------------+   |
 |                                        |
 |  +---------------------------------+   |
-|  |       Excluir Conta             |   | (-> T9: Políticas/Confirmação)
+|  |       Excluir Conta             |   |
 |  +---------------------------------+   |
 |                                        |
 +----------------------------------------+
@@ -115,16 +111,16 @@ O total é de **9 Telas**.
 |  ←          Menu do Anunciante        |
 |                                        |
 |  +---------------------------------+   |
-|  |  1. Gerenciar Perfil Pessoal     |   | (-> T5)
+|  |  1. Gerenciar Perfil Pessoal     |   |
 |  +---------------------------------+   |
 |                                        |
 |  +---------------------------------+   |
-|  |  2. Gerenciar Negócio (Anúncio) |   | (-> T8)
+|  |  2. Gerenciar Negócio (Anúncio) |   |
 |  +---------------------------------+   |
 |                                        |
 |  +---------------------------------+   |
-|  |  3. Criar Novo Anúncio           |   | (-> T7)
-|  +---------------------------------+   | (Condição: Só aparece se não houver 1 anúncio)
+|  |  3. Criar Novo Anúncio           |   |
+|  +---------------------------------+   |
 |                                        |
 +----------------------------------------+
 
@@ -139,11 +135,11 @@ O total é de **9 Telas**.
 |  Endereço: ________________________    |
 |  (Geolocalização Automática)           |
 |  Categoria: [Dropdown]                 |
-|  CNPJ/CPF: ________________________    | (Rigor: deve ser o mesmo do cadastro T2)
+|  CNPJ/CPF: ________________________    |
 |  [UPLOAD DE FOTO AQUI]                 |
 |                                        |
 |     +----------------------------+     |
-|     |    Salvar e Publicar       |     | (Sucesso -> T8: Painel de Gestão)
+|     |    Salvar e Publicar       |     |
 |     +----------------------------+     |
 |                                        |
 +----------------------------------------+
@@ -156,20 +152,18 @@ O total é de **9 Telas**.
 |  [Visualização Rápida: Nome, Categoria]|
 |                                        |
 |  +---------------------------------+   |
-|  |        Visualizar Anúncio       |   | (-> T4: Detalhes)
+|  |        Visualizar Anúncio       |   |
 |  +---------------------------------+   |
 |                                        |
 |  +---------------------------------+   |
-|  |          Editar Anúncio         |   | (-> T7: Formulário)
+|  |          Editar Anúncio         |   |
 |  +---------------------------------+   |
 |                                        |
 |  +---------------------------------+   |
-|  |        Excluir Anúncio          |   | (Confirmação antes de Excluir)
+|  |        Excluir Anúncio          |   |
 |  +---------------------------------+   |
 |                                        |
 +----------------------------------------+
-
-## Fluxo 3: Tela de Apoio e Regras de Segurança
 
 #### **TELA 9: Termos e Políticas (LGPD)**
 +----------------------------------------+
@@ -184,9 +178,7 @@ O total é de **9 Telas**.
 |  ...................................   |
 |                                        |
 |     +----------------------------+     |
-|     |           Fechar           |     | (Retorna à tela anterior)
+|     |           Fechar           |     |
 |     +----------------------------+     |
 |                                        |
 +----------------------------------------+
-
-
