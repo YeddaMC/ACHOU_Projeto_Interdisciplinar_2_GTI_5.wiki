@@ -16,14 +16,14 @@ Fluxo rápido para reproduzir/visualizar:
 **Diagramas presentes nesta pagina:**
 
 
-- ` 1. usecases.puml` — diagrama de casos de uso (resumo principal).
+- ` 1.diagrama de casos de uso (resumo principal).
 - ` 2. DiagramaCasosDeUso_Estruturado_ACHOU.puml` — versão estruturada do diagrama de casos de uso.
 - ` 3. Sequencia_BuscarVisualizarNegocios_CORRIGIDO.puml` — sequência: buscar e visualizar negócios (CU04/CU05).
-- ` 4. Sequencia_GerenciarContaPessoal_CORRIGIDO.puml` — sequência: cadastro e login (CU01/CU02).
-- ` 5. Sequencia_GerenciarPerfilNegocio.puml` — sequência: gerenciar perfil de negócio (CU07).
-- ` 6. Sequencia_FavoritarNegocios.puml` — sequência: favoritar/desfavoritar negócios.
+- ` 4. Sequencia_ConversaoContato.puml` — sequência: conversão e redirecionamento para contato (CU06).
+- ` 5. Sequencia_GerenciarContaPessoal_CORRIGIDO.puml` — sequência: cadastro e login (CU01/CU02).
+- ` 6. Sequencia_GerenciarPerfilNegocio.puml` — sequência: gerenciar perfil de negócio (CU07).
+- ` 7. Sequencia_FavoritarNegocios.puml` — sequência: favoritar/desfavoritar negócios.
 
-- ` 7. Sequencia_ConversaoContato.puml` — sequência: conversão e redirecionamento para contato (CU06).
 - ` 8. DiagramaDeClasses_ACHOU.puml` — diagrama de classes do sistema.
 
 
@@ -124,7 +124,9 @@ WA -- CU06 : CU06
 
 @enduml
 _____________________________________________________________________________________________________________________________________
-     ┌─────────────┐                                                                                  
+# ASCII 2 - CASOS DE USO ESTRUTURADO
+
+                                                                       ┌─────────────┐                                                                                  
                                                                        │Usuário Geral│                                                                                  
                                                                        ├─────────────┤                                                                                  
                                                                        └─────────────┘                                                                                  
@@ -196,7 +198,7 @@ end
 @enduml
 ______________________________________________________________________________________________________________________________________________
 
-  5.4 - Buscar e Visualizar Negócios (CU04 e CU05)                                                                                 
+  # ASCII 3. Buscar e Visualizar Negócios (CU04 e CU05)                                                                                 
                                                                                                                                                                                                                            
                          ┌─┐                                                                                                                                                      ,.-^^-._                                 
                          ║"│                                                                                                                                                     |-.____.-|                                
@@ -312,7 +314,7 @@ end
 
 
 
- 5.5 - Conversão e Contato (CU06)                                                                
+ # ASCII 4. Contato (CU06)                                                                
                                                                                                                                                                           
                          ┌─┐                                                                                                                                              
                          ║"│                                                                                                                                              
@@ -362,7 +364,7 @@ end
 
 ___________________________________________________________________________________________________________________________________
 
-# Gerenciar Conta Pessoal
+# 5. Gerenciar Conta Pessoal
 
 @startuml Sequencia_GerenciarContaPessoal_CORRIGIDO
 
@@ -403,7 +405,7 @@ group Fluxo de Autenticação (CU02 - include obrigatório)
 end
 @enduml
 _________________________________________________________________________
-  5.1 - Gerenciar Conta de Usuário Pessoal (Cadastro e Login)                                                          
+  # ASCII 5.1 - Gerenciar Conta de Usuário Pessoal (Cadastro e Login)                                                          
                                                                                                                                                                                         
                                               ┌─┐                                                                                                                   ,.-^^-._            
                                               ║"│                                                                                                                  |-.____.-|           
@@ -470,11 +472,11 @@ _________________________________________________________________________
 _________________________________________________________________________
 
 
-# 5. Gerenciar Perfil de Negócio
+# 6. Gerenciar Perfil de Negócio
 
 @startuml Sequencia_GerenciarPerfilNegocio
 
-title 5.2 - Gerenciar Perfil de Negócio (CU07)
+title 6.2 - Gerenciar Perfil de Negócio (CU07)
 
 actor Empreendedor
 boundary "App ACHOU! UI" as UI
@@ -513,7 +515,7 @@ end
 
 @enduml
 ___________________________________________________________________________________________________________
-5.2 - Gerenciar Perfil de Negócio (CU07)                                                                            
+# ASCII - 6.2. Gerenciar Perfil de Negócio (CU07)                                                                            
                                                                                                                                                                                                           
                           ┌─┐                                                                                                                                                          ,.-^^-._           
                           ║"│                                                                                                                                                         |-.____.-|          
@@ -590,7 +592,7 @@ ________________________________________________________________________________
 __________________________________________________________________________________________________________
 
 
-# 6. Favoritar  
+# 7. Favoritar  
 
 @startuml Sequencia_FavoritarNegocios
 
@@ -626,9 +628,9 @@ UI -> Consumidor : 8. atualizarIconeFavorito()
 
 @enduml
 _________________________________________________________________________________
-# ASCII - FAVORITAR
+# ASCII - 7. FAVORITAR
 
-                                                          5.3 - Favoritar Negócios (CUC-02)                                                         
+                                                           Favoritar Negócios (CUC-02)                                                         
                                                                                                                                                             
           ┌─┐                                                                                                                     ,.-^^-._                  
           ║"│                                                                                                                    |-.____.-|                 
@@ -686,18 +688,160 @@ ________________________________________________________________________________
            │                                                                                                                     |        |                 
           ┌┴┐                                                                                                                    '-.____.-'                 
 
-
 _____________________________________________________________________________________________________________________
 
-# 7....
-_____________________________________________________________________________
-# ASCII 7...
+_________________________________________________
+# 8 CODIGO DIAGRAMA DE CLASSES DO SISTEMA
 
-__________________________________________________
-# 8 CODIGO DIAGRAMA....
+@startuml DiagramaDeClasses_ACHOU
+
+title 6.0 - Diagrama de Classes do Sistema ACHOU!
+
+' Configuração para facilitar leitura de atributos/métodos
+hide empty members
+
+' 1. CLASSE BASE E USUÁRIO
+class Conta_Usuario {
+  ' Atributos
+  + idUsuario : number {PK}
+  --
+  + nomeCompleto : string
+  + email : string {Único}
+  - senhaHash : string
+  + cpf : string
+  + tipoPerfil : string
+  + statusConta : string
+  --
+  ' Métodos de Negócio
+  + logar(email, senha) : string
+  + cadastrar(dados) : boolean
+  + atualizarDados(dados) : boolean
+}
+
+' 2. CLASSE DE NEGÓCIO
+class Perfil_Negocio {
+  ' Atributos
+  + idNegocio : number {PK}
+  + idUsuario : number {FK, Único}
+  --
+  + nomeFantasia : string
+  + descricao : string
+  + whatsapp : string {Único}
+  + latitude : number
+  + longitude : number
+  + categoria : string
+  + urlImagem : string
+  + statusAtivo : boolean
+  --
+  ' Métodos de Infraestrutura
+  + salvar() : boolean
+  + deletar() : boolean
+  + buscar(lat, long, filtros) : Perfil_Negocio[]
+}
+
+' 3. CLASSE ANUNCIO (PARA CUExt)
+class Anuncio {
+  ' Atributos
+  + idAnuncio : number {PK}
+  + idNegocio : number {FK}
+  --
+  + titulo : string
+  + conteudo : string
+  + dataValidade : Date
+  + urlImagem : string
+  --
+  ' Métodos de Infraestrutura
+  + salvar() : boolean
+  + deletar() : boolean
+}
+
+' 4. CLASSE DE RELACIONAMENTO N:N (FAVORITOS)
+class Favorito {
+  ' Atributos
+  + idFavorito : number {PK}
+  + idConsumidor : number {FK}
+  + idNegocio : number {FK}
+  + dataAdicao : Date
+  --
+  ' Métodos de Negócio
+  + adicionar() : boolean
+  + remover() : boolean
+  + listarPorConsumidor(id) : Perfil_Negocio[]
+}
+
+' =======================================================
+' RELACIONAMENTOS E CARDINALIDADES (6.5)
+' =======================================================
+
+' R1: É Perfilado (Conta_Usuario -> Perfil_Negocio)
+Conta_Usuario "1" -- "0..1" Perfil_Negocio : É Perfilado >
+
+' R2: Tem Anúncio (Perfil_Negocio -> Anuncio)
+Perfil_Negocio "1" -- "0..N" Anuncio : Tem Anúncio >
+
+' R3 e R4: Favoritos (Relacionamento N:N via Classe Associativa)
+Conta_Usuario "1" -- "0..N" Favorito : Pode Favoritar >
+Perfil_Negocio "1" -- "0..N" Favorito : É Favoritado <
+
+@enduml
+
+
 
 _________________________________________________
-# ASCII 8 ...
+# ASCII 8 DIAGRAMA DE CLASSES DO SISTEMA
+
+                     ┌─────────────────────────────────┐                    
+                     │Conta_Usuario                    │                    
+                     ├─────────────────────────────────┤                    
+                     │+ idUsuario : number {PK}        │                    
+                     │--                               │                    
+                     │+ nomeCompleto : string          │                    
+                     │+ email : string {Único}         │                    
+                     │- senhaHash : string             │                    
+                     │+ cpf : string                   │                    
+                     │+ tipoPerfil : string            │                    
+                     │+ statusConta : string           │                    
+                     │--                               │                    
+                     │+ logar(email, senha) : string   │                    
+                     │+ cadastrar(dados) : boolean     │                    
+                     │+ atualizarDados(dados) : boolean│                    
+                     └─────────────────────────────────┘                    
+                                                                            
+                                                                            
+┌───────────────────────────────────────────────┐                           
+│Perfil_Negocio                                 │                           
+├───────────────────────────────────────────────┤                           
+│+ idNegocio : number {PK}                      │                           
+│+ idUsuario : number {FK, Único}               │                           
+│--                                             │                           
+│+ nomeFantasia : string                        │                           
+│+ descricao : string                           │                           
+│+ whatsapp : string {Único}                    │                           
+│+ latitude : number                            │                           
+│+ longitude : number                           │                           
+│+ categoria : string                           │                           
+│+ urlImagem : string                           │                           
+│+ statusAtivo : boolean                        │                           
+│--                                             │                           
+│+ salvar() : boolean                           │                           
+│+ deletar() : boolean                          │                           
+│+ buscar(lat, long, filtros) : Perfil_Negocio[]│                           
+└───────────────────────────────────────────────┘                           
+                                                                            
+┌─────────────────────────┐                                                 
+│Anuncio                  │   ┌────────────────────────────────────────────┐
+├─────────────────────────┤   │Favorito                                    │
+│+ idAnuncio : number {PK}│   ├────────────────────────────────────────────┤
+│+ idNegocio : number {FK}│   │+ idFavorito : number {PK}                  │
+│--                       │   │+ idConsumidor : number {FK}                │
+│+ titulo : string        │   │+ idNegocio : number {FK}                   │
+│+ conteudo : string      │   │+ dataAdicao : Date                         │
+│+ dataValidade : Date    │   │--                                          │
+│+ urlImagem : string     │   │+ adicionar() : boolean                     │
+│--                       │   │+ remover() : boolean                       │
+│+ salvar() : boolean     │   │+ listarPorConsumidor(id) : Perfil_Negocio[]│
+│+ deletar() : boolean    │   └────────────────────────────────────────────┘
+└─────────────────────────┘                                                 
 
 
 _________________________________________________________________________________
