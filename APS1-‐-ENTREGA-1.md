@@ -324,7 +324,7 @@ O sucesso da solução será medido com base nos seguintes **Critérios de Aceit
 
 CNDL - CONFEDERAÇÃO NACIONAL DE DIRIGENTES LOJISTAS. Varejo de Proximidade: a ascensão das lojas de bairro. Disponível em: https://cndl.org.br/varejosa/varejo-de-proximidade-a-ascensao-das-lojas-de-bairro/ #:~:text=O%20varejo%20de%20proximidade%20representa%20uma%20mudan%C 3%A7a,brasileiro. %20As%20lojas%20de%20bairro%20oferecem%20conveni%C3%AAncia. Acesso em: 17 set. 2025.
 
-MORENO, Carlos. The 15-Minute City . [S.l.: s.n.], [2020].
+MORENO, Carlos.Droit de Cité: De la «ville-monde» à la «ville du quart d’heure». Paris: L’ Observatoire, 2020.
 
 NORMAN, Donald A. The Design of Everyday Things. New York: Basic Books, 2013.
 
