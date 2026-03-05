@@ -37,4 +37,12 @@
 
 
 
-**Carga Horária desta Sessão:** 2 horas.
+### 📊 CONTROLE DE CARGA HORÁRIA (SPRINT 0)
+
+| Tarefa Realizada (Em Dupla) | Status | Horas |
+| :--- | :--- | :--- |
+| Estudo de Material, Feedbacks | Concluído | 3.0h |
+| Tema e Conceito Visual | Concluído | 0.5h (30min) |
+| Reestruturação Ágil (Backlogs, US, CU e Roadmap) | Concluído | 4.0h |
+| Configuração de Ambiente de Gestão (GitHub/Wiki) | Concluído | 4.0h |
+| **TOTAL ACUMULADO SPRINT 0** | | **11.5h** |
