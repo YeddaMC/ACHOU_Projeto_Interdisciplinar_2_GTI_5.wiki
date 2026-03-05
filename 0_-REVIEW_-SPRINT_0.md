@@ -50,8 +50,8 @@ Status: [X] Concluído [ ] Pendente
 
 ## 2. SÍNTESE DAS DAILYS
 
-* **Semana 1:** O time focou na compreensão dos requisitos acadêmicos e na análise detalhada das solicitações de entrega. Houve o alinhamento sobre a proposta de valor do app e a revisão baseada no WIPEX.
-* **Semana 2:** Foco na transição para a gestão ágil. Decisão das tecnologias e estruturação do fluxo de trabalho, garantindo que o Kanban e o Roadmap estivessem sincronizados.
+* **Semana 1:** Focamos na compreensão dos requisitos acadêmicos e na análise detalhada das solicitações de entrega. Houve o alinhamento sobre a proposta de valor do app e a revisão baseada no WIPEX.
+* **Semana 2:** Foco na transição para a gestão ágil - termos técnicos e adaptações. Decisão das tecnologias e estruturação do fluxo de trabalho, garantindo que o Kanban e o Roadmap estivessem sincronizados.
 
 ---
 
