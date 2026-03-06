@@ -12,7 +12,7 @@ Item: Estudo de Material (Análise de solicitações de entrega e feedbacks)
 Atribuído: [TODOS]  
 Status: [X] Concluído [ ] Pendente  
 
-Item: Estruturar Time  
+Item: Estruturar Equipe  
 Atribuído: [TODOS]  
 Status: [X] Concluído [ ] Pendente  
 
@@ -29,6 +29,7 @@ Atribuído: [TODOS]
 Status: [X] Concluído [ ] Pendente  
 
 Item: Lean Inception (MVP)  
+Mapeamento de atividades.
 Atribuído: [TODOS]  
 Status: [X] Concluído [ ] Pendente  
 
