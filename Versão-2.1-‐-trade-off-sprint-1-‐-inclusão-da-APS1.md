@@ -2,7 +2,7 @@
 
 | Data | Versão | Descrição | Autor |
 | :--- | :--- | :--- | :--- |
-| 01/03/2026 | 2.0 | [Revisão completa e atualização WIPEX. Reestruturação Ágil (Backlogs). Relação US x CU. Roadmap estratégico, Kanban e planejamento de Sprints.](https://github.com/YeddaMC/ACHOU_Projeto_Interdisciplinar_2_GTI_5/wiki/0-%E2%80%90-VERSIONAMENTO_SPRINT_0) | Mary Ana / Yedda |
+| 01/03/2026 | [2.0](https://github.com/YeddaMC/ACHOU_Projeto_Interdisciplinar_2_GTI_5/wiki/0-%E2%80%90-VERSIONAMENTO_SPRINT_0)| Revisão completa e atualização WIPEX. Reestruturação Ágil (Backlogs). Relação US x CU. Roadmap estratégico, Kanban e planejamento de Sprints. | Mary Ana / Yedda |
 | 15/03/2026 | 2.1 | Atualização do escopo para inclusão da Modelagem NoSQL (APS1) e ajuste da SPRINT 1 - cronograma/esforço para rastreabilidade. | Mary Ana / Yedda |
 
 ---
