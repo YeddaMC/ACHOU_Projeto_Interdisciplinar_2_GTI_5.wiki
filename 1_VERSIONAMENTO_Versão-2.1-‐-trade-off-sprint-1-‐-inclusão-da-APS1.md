@@ -34,30 +34,33 @@ O **Project Backlog** consolida o escopo total do sistema **ACHOU!**, separando 
 | | F9 - Customiz. | US09 | Alternar entre modo claro e escuro. | Baixa |
 
 ---
+## 4. SPRINT BACKLOG (ciclos de 2 semanas)
 
-# 4. SPRINT BACKLOG (Ciclos de 2 Semanas)
+### SPRINT 1
+**Foco:** T1, T2 e T3 com integração ao Firebase (cadastro e login).  
+**Tarefas:** Configuração React Native + Firebase; coleção Usuários; implementação de T1 (Tela Inicial), T2 (Cadastro) e T3 (Login) com banco funcionando.  
+**Entrega:** T1, T2 e T3 funcionais com Firebase.
 
-### SPRINT 1: Infraestrutura e Identidade
-* **Foco:** Setup, Cadastro de Usuários e Modelagem de Dados.
-* **Tarefas:** Setup React Native + Firebase; **Elaboração da Modelagem NoSQL (APS1)**; Coleção "Users"; Implementar CU01, CU02 e CU03; **Versionamento 2.1 (Ajuste de Escopo/Trade-off)**.
-* **Entrega:** Ambiente configurado, documentação técnica APS1 e sistema de perfis funcional.
+### SPRINT 2
+**Foco:** criação/edição de anúncios, gestão de perfil e gestão de anúncios.  
+**Tarefas:** coleção Anúncios; implementação de T6 (Criação/Edição de Anúncio), T5 (Perfil de qualquer usuário, anunciante ou não), T7 (Painel de Gestão de anúncios); upload de imagens no Cloudinary.  
+**Entrega:** T1, T5, T6 e T7 funcionais com anúncios e imagens.
 
-### SPRINT 2: Preparação para o Core Business
-* **Foco:** Dados do Negócio e Geolocalização.
-* **Tarefas:** Coleção "Ads"; Implementar CU07; Integração GPS/Geocoding; Storage (Fotos); Seed de 10 anúncios.
-* **Entrega:** Base de dados com inteligência geográfica e imagens.
-
-### SPRINT 3: Entrega do Core Business
-* **Foco:** O Coração do App.
-* **Tarefas:** Implementar CU04 (Motor de Busca); CU05 (Detalhes); CU06 (WhatsApp).
-* **Entrega:** Busca por proximidade funcional e conversão em contato.
+### SPRINT 3
+**Foco:** geolocalização e busca.  
+**Tarefas:** GPS, ViaCEP e  Nominatim; busca por proximidade; detalhes e contato do negócio.  
+**Entrega:** busca por localização funcional.
 
 ### SPRINT 4: Engajamento e Gestão
-* **Foco:** Retenção e Modelo de Negócio.
-* **Tarefas:** Implementar CU08 (Favoritos); CU11 (Denúncia); CU10 (Painel Gestão); CU09 (Lógica Planos).
-* **Entrega:** Ferramentas de controle para o anunciante e segurança.
+* **Foco:** Retenção, segurança e relacionamento com o usuário.
+* **Tarefas:** Implementar T8 (Favoritos), T9 (Contato/Fale Conosco), T10 (Políticas) e T11 (Termos e Condições); consolidar fluxo de denúncia e comunicação.(admin)
+* **Entrega:** Funcionalidades de engajamento, suporte ao usuário e conformidade (políticas e termos) ativas no app.
+
+
 
 ### SPRINT 5: Governança e Refinamento
-* **Foco:** Qualidade e Customização.
-* **Tarefas:** Implementar CU12 (Admin); Refinar Filtros; Implementar Modo Claro/Escuro (RF21).
-* **Entrega:** Sistema completo com governança administrativa e refinamentos de UI/UX.
+* **Foco:** Administração e melhorias finais da experiência.
+* **Tarefas:** Implementar T12 (Planos), módulo de administração, refino de filtros e ajustes finais de UI/UX.
+* **Entrega:** Sistema final com governança administrativa, planos e refinamentos de uso.
+
+
