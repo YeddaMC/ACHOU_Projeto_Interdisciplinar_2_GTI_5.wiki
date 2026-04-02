@@ -15,18 +15,18 @@
 
 | Data | Integrante | Início/Fim | O que fiz ontem? | O que farei hoje? | Obstáculos |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| 20/03 | Mary-Ana | 19:00-19:15 | Planeamento da Sprint 2 | Formulário anuncios-Estruturação da COLEÇÃO ANÚNCIOS | Nenhum |
-| 20/03 | YeddaMC | 19:00-19:15 | Planeamento da Sprint 2 | Configuração da API Cloudinary | Criação de conta e ajustes |
-| 22/03 | YeddaMC | 19:00-19:15 | Configuração Cloudinary | Desenvolver TELA 6  | Sincronismo Upload vs Banco |
-| 22/03 | Mary-Ana | 19:00-19:15 | Estruturação da COLEÇÃO | Testes de persistência no DB | Nenhum |
-| 26/03 | Mary-Ana | 19:00-19:15 | Testes de persistência | integrar via cep e nominatim Captura de lat-lon (RF02) | Nenhum |
-| 26/03 | YeddaMC | 19:00-19:15 | Desenvolvimento TELA 6 | Endereço com preechimento automatico a partir do CEP - Vincular Coordenadas à anúncios | Nenhum |
-| 31/03 | Mary-Ana | 19:00-19:15 | ADS | SEED: Cadastro de Anúncios Reais | Nenhum |
-| 01/04 | equipe | 19:00-19:15 | Finalização da testes do crud ( gestão de anúncios) | Elaborar Relatório de Review | --- |
+| 20/03 | Mary-Ana | 18:00-18:15 | Planeamento da Sprint 2 | Formulário anuncios-Estruturação da COLEÇÃO ANÚNCIOS | Nenhum |
+| 20/03 | YeddaMC | 18:00-18:15 | Planeamento da Sprint 2 | Configuração da API Cloudinary | Criação de conta e ajustes |
+| 22/03 | YeddaMC | 18:00-18:15 | Configuração Cloudinary | Desenvolver TELA 6  | Sincronismo Upload vs Banco |
+| 22/03 | Mary-Ana | 18:00-18:15 | Estruturação da COLEÇÃO | Testes de persistência no DB | Nenhum |
+| 26/03 | Mary-Ana | 18:00-18:15 | Testes de persistência | integrar via cep e nominatim Captura de lat-lon (RF02) | Nenhum |
+| 26/03 | YeddaMC | 18:00-18:15 | Desenvolvimento TELA 6 | Endereço com preechimento automatico a partir do CEP - Vincular Coordenadas à anúncios | Nenhum |
+| 31/03 | Mary-Ana | 18:00-18:15 | ADS | SEED: Cadastro de Anúncios Reais | Nenhum |
+| 01/04 | equipe | 18:00-18:15 | Finalização da testes do crud ( gestão de anúncios) | Elaborar Relatório de Review | --- |
 
 **Consenso Técnico da Daily:**
 **Discussão:** Inviabilidade de testar sensores de GPS real em ambiente Web/Expo Go e custos de armazenamento de imagens no Firebase.  
-**Decisão:** O grupo optou pelo **Cloudinary** para garantir a otimização de imagens (incluindo formatos modernos como **WebP**) e gratuidade com bom limite de armazenamento, salvando no banco de dados a URL gerada após o upload. Para o GPS, decidiu-se realizar o SEED com coordenadas validadas à partir da opção de inserção do CEP para garantir a massa de dados, postergando o teste de uso do GPS.
+**Decisão:** O grupo optou pelo **Cloudinary** para garantir a otimização de imagens (incluindo formatos modernos como **WebP**) e gratuidade com bom limite de armazenamento, salvando no banco de dados a URL gerada após o upload. Implementamos backend para exclusão da imagem em caso de exclusão do anuncio. Para o GPS, decidiu-se realizar o SEED com coordenadas validadas à partir da opção de inserção do CEP para garantir a massa de dados, postergando o teste de uso do GPS.
 
 ---
 
