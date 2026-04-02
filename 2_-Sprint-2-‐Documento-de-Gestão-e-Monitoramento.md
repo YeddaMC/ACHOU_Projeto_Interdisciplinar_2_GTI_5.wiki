@@ -58,6 +58,13 @@
 * **Nº de Entregas Semanais Realizadas:** 2 (Estrutura de DB/Cloudinary e Telas de criação, visualização, edição e exclusão do anúncio).
 * **Síntese das Dailys:** A equipe decidiu substituir o armazenamento pago do Firebase pelo Cloudinary para permitir a otimização automática de imagens em WebP, garantindo gratuidade com bom limite de armazenamento e requisições. Além disso, decidiu-se realizar o SEED com coordenadas validadas externamente para garantir a massa de dados, postergando o teste de uso do GPS.
 
-**3.3. Análise Crítica**
-* **Dificuldades Encontradas:** Inviabilidade técnica de testar sensores de GPS em ambiente Expo Go/Web e necessidade de configuração extra de segurança na API do Cloudinary.
-* **Lições Aprendidas:** A utilização de URLs geradas pós-upload no banco de dados economiza recursos de processamento. 
+### 3.3. Análise Crítica
+
+**Dificuldades Encontradas:**
+* **Limitações de Hardware e Ambiente:** Inviabilidade técnica de testar sensores de GPS no ambiente Expo Go/Web, exigindo emuladores específicos ou builds nativas.
+* **Sincronização do Fluxo de Trabalho:** Dificuldade em manter a atualização do quadro **Kanban** em paralelo a períodos de **programação focada**. O estado de imersão no desenvolvimento (fluxo) muitas vezes impossibilitou o registro imediato do andamento das tarefas, tornando complexa a precisão posterior no relato e registro das etapas concluídas.
+* **Documentação em Trabalho Colaborativo:** A adoção de **Pair Programming** dificultou o relato individual de progresso, uma vez que o foco da equipe estava direcionado à resolução conjunta de problemas e construção do código em tempo real.
+
+**Lições Aprendidas:**
+* **Eficiência de Dados:** A utilização de URLs geradas pós-upload no banco de dados demonstrou ser uma prática excelente para economizar recursos de processamento e simplificar o consumo de mídia pelo front-end.
+* **Gestão de Metodologia:** Compreensão de que ferramentas de gestão (como o Kanban) precisam de momentos dedicados para atualização, de forma que não fragmentem o raciocínio lógico e quebre o fluxo durante o desenvolvimento técnico.
