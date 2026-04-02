@@ -26,7 +26,7 @@
 
 **Consenso Técnico da Daily:**
 **Discussão:** Inviabilidade de testar sensores de GPS real em ambiente Web/Expo Go e custos de armazenamento de imagens no Firebase.  
-**Decisão:** O grupo optou pelo **Cloudinary** para garantir a otimização de imagens (incluindo formatos modernos como **WebP**) e gratuidade com bom limite de armazenamento, salvando no banco de dados a URL gerada após o upload. Para o GPS, decidiu-se realizar o SEED com coordenadas validadas externamente para garantir a massa de dados, postergando o teste de uso do GPS.
+**Decisão:** O grupo optou pelo **Cloudinary** para garantir a otimização de imagens (incluindo formatos modernos como **WebP**) e gratuidade com bom limite de armazenamento, salvando no banco de dados a URL gerada após o upload. Para o GPS, decidiu-se realizar o SEED com coordenadas validadas à partir da opção de inserção do CEP para garantir a massa de dados, postergando o teste de uso do GPS.
 
 ---
 
@@ -39,13 +39,13 @@
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | RF12 | Coleção Anúncios e Cloudinary | Mary-Ana | 19/03 | 24/03 | Criar Schema no Firestore e integrar Cloudinary para armazenamento de URLs e otimização de imagens em WebP. |
 | CU07 | Criar Tela 6 (Cadastro) | YeddaMC | 24/03 | 30/03 | Interface de formulário com persistência de dados e telas de criação, visualização, edição e exclusão. |
-| RF02 | Captura de Geolocalização | Mary/Yedda | 27/03 | 31/03 | Integração com ViaCEP e Nominatim para converter endereço em Lat/Long no cadastro do anúncio. |
-| SEED | Cadastro de Anúncios Reais | Mary-Ana | 31/03 | 01/04 | Inserção de anúncios reais no banco de dados para garantir massa crítica para o motor de busca. |
+| RF02 | Captura de Geolocalização | Mary/Yedda | 27/03 | 31/03 | Integração com ViaCEP e Nominatim para converter CEP em Lat/Long criando os respectivos campos na coleção anúncios. |
+| SEED | Cadastro de Anúncios Reais | Mary-Ana | 31/03 | 01/04 | Inserção de anúncios reais no banco de dados para garantir massa crítica para validação de anúncios, criação de imagens e urls no DB, painel de gestão e testes de geolocalização. |
 
 ---
 
 ### 3. Relatório de Review e Retrospectiva
-**Frequência:** Ao final de cada entrega quinzenal  
+
 **Documento de Review - Sprint #2**
 
 **3.1. Planejado vs. Realizado**
@@ -61,10 +61,10 @@
 ### 3.3. Análise Crítica
 
 **Dificuldades Encontradas:**
-* **Limitações de Hardware e Ambiente:** Inviabilidade técnica de testar sensores de GPS no ambiente Expo Go/Web, exigindo emuladores específicos ou builds nativas.
-* **Sincronização do Fluxo de Trabalho:** Dificuldade em manter a atualização do quadro **Kanban** em paralelo a períodos de **programação focada**. O estado de imersão no desenvolvimento (fluxo) muitas vezes impossibilitou o registro imediato do andamento das tarefas, tornando complexa a precisão posterior no relato e registro das etapas concluídas.
-* **Documentação em Trabalho Colaborativo:** A adoção de **Pair Programming** dificultou o relato individual de progresso, uma vez que o foco da equipe estava direcionado à resolução conjunta de problemas e construção do código em tempo real.
+* **Limitações de Hardware e Ambiente:** Inviabilidade técnica de testar sensores de GPS no ambiente Expo Go/Web, exigindo emuladores específicos ou builds nativas. Prosseguimos o desenvolvimento usando referencia de CEP. Para a próxima etapa deveremos implementar mais dados de referencia para que o NOMINATIM gere os dados de localização de maneira mais precisa. Além de CEP vamos utilizar também endereço já que nos testes dessa etapa verificamos que CEP é uma referencia de área (devolvendo a localização mediana relacionada à toda extensão abrangida pelo mesmo) e não de ponto de localização.
+* **Sincronização do Fluxo de Trabalho:** Dificuldade em manter registros atualizados em paralelo a períodos de **programação focada**. O estado de imersão no fluxo muitas vezes impossibilitou o registro imediato do andamento das tarefas, tornando complexa a precisão posterior no relato e registro das decisões técnicas tomadas nas etapas concluídas.
+* **Documentação em Trabalho Colaborativo:** A adoção de **Pair Programming** dificultou o relato individual de progresso, uma vez que o foco da equipe estava direcionado à resolução conjunta de problemas, busca de soluções técnicas e construção do código .
 
 **Lições Aprendidas:**
 * **Eficiência de Dados:** A utilização de URLs geradas pós-upload no banco de dados demonstrou ser uma prática excelente para economizar recursos de processamento e simplificar o consumo de mídia pelo front-end.
-* **Gestão de Metodologia:** Compreensão de que ferramentas de gestão (como o Kanban) precisam de momentos dedicados para atualização, de forma que não fragmentem o raciocínio lógico e quebre o fluxo durante o desenvolvimento técnico.
+* **Gestão de Metodologia:** Compreensão de que ferramentas de gestão precisam de momentos dedicados para atualização, de forma que não fragmentem o raciocínio lógico e quebrem o fluxo durante o desenvolvimento técnico. E que precisamos desenvolver o hábito de manter anotações durante a tomada de decisões já que durante o desenvolvimento temos encontrado dúvidas técnicas que não são previamente conhecidas.
