@@ -28,6 +28,9 @@
 **Discussão:** Inviabilidade de testar sensores de GPS real em ambiente Web/Expo Go e custos de armazenamento de imagens no Firebase.  
 **Decisão:** O grupo optou pelo **Cloudinary** para garantir a otimização de imagens (incluindo formatos modernos como **WebP**) e gratuidade com bom limite de armazenamento, salvando no banco de dados a URL gerada após o upload. Implementamos backend para exclusão da imagem em caso de exclusão do anuncio. Para o GPS, decidiu-se realizar o SEED com coordenadas validadas à partir da opção de inserção do CEP para garantir a massa de dados, postergando o teste de uso do GPS.
 
+**Discussão:** O uso das regras de planos e campos obrigatórios nesse momento dificulta a etapa de testes.
+
+**Decisão** Decidimos usar regras flexíveis permitindo campos em branco e ignorando diferença de níveis de usuário (planos) nessa teste. Estamos usando provisoriamente regras simplificadas para agilizar os testes de validação.
 ---
 
 ### 2. Planeamento da Sprint 2
