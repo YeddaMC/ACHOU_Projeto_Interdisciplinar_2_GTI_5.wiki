@@ -60,4 +60,4 @@
 
 **3.3. Análise Crítica**
 * **Dificuldades Encontradas:** Inviabilidade técnica de testar sensores de GPS em ambiente Expo Go/Web e necessidade de configuração extra de segurança na API do Cloudinary.
-* **Lições Aprendidas:** A utilização de URLs geradas pós-upload no banco de dados economiza recursos de processamento. A execução do SEED é vital para testar a lógica de busca hiperlocal, pois não se testa saída (output) sem garantir a entrada de dados (input).
+* **Lições Aprendidas:** A utilização de URLs geradas pós-upload no banco de dados economiza recursos de processamento. 
