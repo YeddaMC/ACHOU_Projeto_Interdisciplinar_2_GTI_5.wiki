@@ -1,0 +1,63 @@
+# Documento de Gestão e Monitoramento do Projeto Interdisciplinar II - GTI
+
+**Histórico da Revisão**
+
+| Data | Ciclo | Descrição | Autor |
+| :--- | :--- | :--- | :--- |
+| 19/03/2026 | inicio | sprint 2 | Mary / Yedda |
+| 02/04/2026 | fim | Review da Sprint 2 | Mary / Yedda |
+
+---
+
+### 1. Registro de Daily Scrum 
+**Frequência:** Diária (nos dias de trabalho) | **Duração Máxima:** 15 min  
+**Objetivo:** Sincronismo da equipe, resolução de impedimentos e tomada de decisão técnica.
+
+| Data | Integrante | Início/Fim | O que fiz ontem? | O que farei hoje? | Obstáculos |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| 20/03 | Mary-Ana | 19:00-19:15 | Planeamento da Sprint 2 | Formulário anuncios-Estruturação da COLEÇÃO ANÚNCIOS | Nenhum |
+| 20/03 | YeddaMC | 19:00-19:15 | Planeamento da Sprint 2 | Configuração da API Cloudinary | Criação de conta e ajustes |
+| 22/03 | YeddaMC | 19:00-19:15 | Configuração Cloudinary | Desenvolver TELA 6  | Sincronismo Upload vs Banco |
+| 22/03 | Mary-Ana | 19:00-19:15 | Estruturação da COLEÇÃO | Testes de persistência no DB | Nenhum |
+| 26/03 | Mary-Ana | 19:00-19:15 | Testes de persistência | integrar via cep e nominatim Captura de lat-lon (RF02) | Nenhum |
+| 26/03 | YeddaMC | 19:00-19:15 | Desenvolvimento TELA 6 | Endereço com preechimento automatico a partir do CEP - Vincular Coordenadas à anúncios | Nenhum |
+| 31/03 | Mary-Ana | 19:00-19:15 | ADS | SEED: Cadastro de Anúncios Reais | Nenhum |
+| 01/04 | equipe | 19:00-19:15 | Finalização da testes do crud ( gestão de anúncios) | Elaborar Relatório de Review | --- |
+
+**Consenso Técnico da Daily:**
+**Discussão:** Inviabilidade de testar sensores de GPS real em ambiente Web/Expo Go e custos de armazenamento de imagens no Firebase.  
+**Decisão:** O grupo optou pelo **Cloudinary** para garantir a otimização de imagens (incluindo formatos modernos como **WebP**) e gratuidade com bom limite de armazenamento, salvando no banco de dados a URL gerada após o upload. Para o GPS, decidiu-se realizar o SEED com coordenadas validadas externamente para garantir a massa de dados, postergando o teste de uso do GPS.
+
+---
+
+### 2. Planeamento da Sprint 2
+**Frequência:** Quinzenal | **Foco:** Casos de Uso Críticos  
+**Sprint 2 - Projeto Achou!** | **Período:** 19/03/2026 a 02/04/2026  
+**Objetivo da Sprint:** Implementar o inventário de anúncios com inteligência geográfica e upload de mídia otimizada.
+
+| ID | Tarefa / Requisito | Responsável | Início | Fim | Proposta de Solução (Detalhado) |
+| :--- | :--- | :--- | :--- | :--- | :--- |
+| RF12 | Coleção Anúncios e Cloudinary | Mary-Ana | 19/03 | 24/03 | Criar Schema no Firestore e integrar Cloudinary para armazenamento de URLs e otimização de imagens em WebP. |
+| CU07 | Criar Tela 6 (Cadastro) | YeddaMC | 24/03 | 30/03 | Interface de formulário com persistência de dados e telas de criação, visualização, edição e exclusão. |
+| RF02 | Captura de Geolocalização | Mary/Yedda | 27/03 | 31/03 | Integração com ViaCEP e Nominatim para converter endereço em Lat/Long no cadastro do anúncio. |
+| SEED | Cadastro de Anúncios Reais | Mary-Ana | 31/03 | 01/04 | Inserção de anúncios reais no banco de dados para garantir massa crítica para o motor de busca. |
+
+---
+
+### 3. Relatório de Review e Retrospectiva
+**Frequência:** Ao final de cada entrega quinzenal  
+**Documento de Review - Sprint #2**
+
+**3.1. Planejado vs. Realizado**
+* **Tarefas Planejadas:** 5
+* **Tarefas Concluídas:** 5
+* **Justificativa de Pendências:** Embora as tarefas técnicas tenham sido concluídas, o teste de localização do usuário via GPS não foi realizado e foi postergado. A justificativa deve-se à impossibilidade técnica de validar sensores de GPS real em ambiente Expo Go ou Web. Para a realização deste teste, será necessário realizar a build do projeto e gerar o APK para instalação e validação em hardware real.
+
+**3.2. Métricas de Esforço e Entrega**
+* **Total de Horas Trabalhadas (Equipe):** 24 horas (Sendo 10h de programação focada de cada membro, totalizando 20h, somadas a 4h de discussão conjunta e remodelagem de cronograma e sprints para gestão de tempo e organização no cumprimento dos prazos acadêmicos).
+* **Nº de Entregas Semanais Realizadas:** 2 (Estrutura de DB/Cloudinary e Telas de criação, visualização, edição e exclusão do anúncio).
+* **Síntese das Dailys:** A equipe decidiu substituir o armazenamento pago do Firebase pelo Cloudinary para permitir a otimização automática de imagens em WebP, garantindo gratuidade com bom limite de armazenamento e requisições. Além disso, decidiu-se realizar o SEED com coordenadas validadas externamente para garantir a massa de dados, postergando o teste de uso do GPS.
+
+**3.3. Análise Crítica**
+* **Dificuldades Encontradas:** Inviabilidade técnica de testar sensores de GPS em ambiente Expo Go/Web e necessidade de configuração extra de segurança na API do Cloudinary.
+* **Lições Aprendidas:** A utilização de URLs geradas pós-upload no banco de dados economiza recursos de processamento. A execução do SEED é vital para testar a lógica de busca hiperlocal, pois não se testa saída (output) sem garantir a entrada de dados (input).
