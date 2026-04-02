@@ -30,7 +30,7 @@
 
 **Discussão:** O uso das regras de planos e campos obrigatórios nesse momento dificulta a etapa de testes.
 
-**Decisão** Decidimos usar regras flexíveis permitindo campos em branco e ignorando diferença de níveis de usuário (planos) nessa teste. Estamos usando provisoriamente regras simplificadas para agilizar os testes de validação.
+**Decisão:** Decidimos usar regras flexíveis permitindo campos em branco e ignorando diferença de níveis de usuário (planos) nessa teste. Estamos usando provisoriamente regras simplificadas para agilizar os testes de validação.
 ---
 
 ### 2. Planeamento da Sprint 2
