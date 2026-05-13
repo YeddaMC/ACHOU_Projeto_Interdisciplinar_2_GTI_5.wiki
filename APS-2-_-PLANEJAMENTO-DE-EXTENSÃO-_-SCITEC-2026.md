@@ -63,7 +63,7 @@ A ação resolve a necessidade de organização de fluxos de estudo e a invisibi
 
 ## 8. Indicadores de resultado
 
-Taxa de Aprendizado: % de participantes que conseguiram criar o repositório de perfil e vincular pelo menos uma disciplina.
+Aproveitamento : % de participantes que conseguiram criar o repositório de perfil e vincular pelo menos um projeto ao perfil.
 
 Nível de Inclusão Digital: Percepção do público sobre a melhora de sua literacia digital após a ação.
 
