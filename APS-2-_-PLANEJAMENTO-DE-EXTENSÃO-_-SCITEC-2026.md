@@ -26,13 +26,12 @@ A ação resolve a necessidade de organização de fluxos de estudo e a invisibi
 
 ## 4.Metodologia de execução (metodologias ativas)
 
-
 | Fase da Ação | Metodologia Ativa | Descrição da Atividade |
 | :--- | :--- | :--- |
-| Configuração | Mão na Massa (Hands-on) | Criação de conta gratuita, do Repositório de Perfil (Profile README) e estruturação do primeiro repositório de disciplina/projeto. |
-| Organização | Gestão Ágil | Estruturação de cronogramas de estudo e priorização de conteúdos. |
-| Documentação | Escrita Estruturada | Uso de IA para converter textos de trabalhos acadêmicos/projetos em Markdown e estruturação de páginas na Wiki. |
-| Integração | Hipervínculos em MD | Vinculação técnica entre o repositório central, repositórios de disciplinas e documentação Wiki via código Markdown. |
+| **Configuração** | Mão na Massa (Hands-on) | Criação de conta gratuita, do Repositório de Perfil (Profile README) e estruturação do primeiro repositório de disciplina/projeto. |
+| **Documentação** | Escrita Estruturada | Uso de IA para converter textos de trabalhos acadêmicos/projetos em Markdown e estruturação de páginas na Wiki. |
+| **Integração** | Hipervínculos em MD | Vinculação técnica entre o repositório central, repositórios de disciplinas e documentação Wiki via código Markdown. |
+
 
 ## 5. Plano de capacitação (roteiro da oficina)
 
@@ -61,7 +60,7 @@ A ação resolve a necessidade de organização de fluxos de estudo e a invisibi
 * Contas individuais no GitHub.
 * Ferramentas de IA  para auxílio na estruturação de textos Markdown.
 
-## 8. Indicadores de resultado
+## 8. Resultados
 
 Aproveitamento : % de participantes que conseguiram criar o repositório de perfil e vincular pelo menos um projeto ao perfil.
 
