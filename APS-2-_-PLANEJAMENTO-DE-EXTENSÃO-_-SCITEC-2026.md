@@ -49,11 +49,11 @@ A ação resolve a necessidade de organização de fluxos de estudo e a invisibi
 
 ## 6. Cronograma de Atividades da Extensão
 
-* 07/05/26: Ideação e documentação.
+* 07 de maio de 2026: Ideação e documentação.
 
-* Data :Preparação dos materiais didáticos (guias rápidos para todas as etapas incluindo prompts de IA) para a atividade e para consulta posterior.
+* maio de 2026 :Preparação dos materiais didáticos (guias rápidos para todas as etapas incluindo prompts de IA) para a atividade e para consulta posterior.
 
-* DATA (SCiTec): Realização da Oficina "Portfólio 4.0" presencial no Campus Pinhais.
+*  (SCiTec): Realização da Oficina "Portfólio 4.0" presencial no Campus Pinhais.
 
 ## 7. Recursos e Infraestrutura
 * Laboratórios de informática do IFPR Pinhais com acesso à internet.
