@@ -24,7 +24,7 @@ ODS Selecionados:
 ## 3.Justificativa do Impacto: 
 A ação resolve a necessidade de organização de fluxos de estudo e a invisibilidade de produções acadêmicas. Ao transformar trabalhos escolares/acadêmicos em um portfólio estruturado, o beneficiário aumenta sua literacia digital e suas chances de empregabilidade, apresentando competências de forma profissional para recrutadores.
 
-## 4.3. Metodologia de execução (metodologias ativas)
+## 4.Metodologia de execução (metodologias ativas)
 
 
 | Fase da Ação | Metodologia Ativa | Descrição da Atividade |
