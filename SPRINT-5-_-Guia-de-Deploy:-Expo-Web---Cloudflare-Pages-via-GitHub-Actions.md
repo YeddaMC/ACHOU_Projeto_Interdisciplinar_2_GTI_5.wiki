@@ -1,8 +1,9 @@
 
 # 🚀 Guia de Deploy: Expo Web + Cloudflare Pages via GitHub Actions
 
-Este guia documenta o passo a passo completo que realizamos para configurar a integração contínua (CI/CD) de um aplicativo Expo Web, injetando variáveis de ambiente do Firebase e Cloudinary, e realizando o deploy automático no Cloudflare Pages. No final inserimos um vídeo da execução do deploy automático. 
+Este guia documenta o passo a passo completo que realizamos para configurar a integração contínua (CI/CD) de um aplicativo Expo Web, injetando variáveis de ambiente do Firebase e Cloudinary, e realizando o deploy automático no Cloudflare Pages. 
 
+📺 [Vídeo Deploy Automatizado](https://drive.google.com/file/d/1GMN-xeY6ybpEBOIthsXMeDoEooyp8c7H/view?usp=sharing)
 ---
 
 ## 🛠️ Parte 1: Coletar as chaves e tokens
