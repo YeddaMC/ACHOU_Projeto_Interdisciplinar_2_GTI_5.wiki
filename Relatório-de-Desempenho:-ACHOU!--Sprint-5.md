@@ -92,17 +92,21 @@ A equipe concentrou 100% da capacidade operacional restante dos 15 dias úteis d
 * **Isolamento de Credenciais (Secrets):** Configuração de chaves de API confidenciais ocultas nas configurações do repositório, garantindo injeção segura apenas em tempo de execução de produção.
 
 ### 4.3. Lições Aprendidas na Gestão do Fluxo
+
+* **Adaptação de Cronograma:** O registro transparente de pausas forçadas e o cálculo de dias efetivos de desenvolvimento (15 dias vs. 29 dias de ciclo total com estagnação do desenvolvimento e atraso de início) evitam distorções e falsas interpretações nas métricas de produtividade reais da equipe. Esta readequação temporal e a respectiva mudança no planejamento macro de entregas foram formalmente registradas e documentadas sob o [versionamento 2.3 ](https://github.com/YeddaMC/ACHOU_Projeto_Interdisciplinar_2_GTI_5/wiki/5_Vers%C3%A3o-2.3-%E2%80%90-trade-off-sprint-5-%E2%80%90-cronograma)do ecossistema, garantindo a governança e o histórico de evolução do projeto frente às contingências.
+
 * **Gerenciamento de Crise:** Projetos de software precisam saber operar a Restrição Tripla e manter a qualidade na entrega de valor. Adiar uma entrega futura periférica (Sprint 6) protege a integridade e estabilidade da infraestrutura central que está sendo entregue na Sprint 5 e reequilibra o vetor do projeto, restabelecendo a estabilidade e a governança entre as restrições conflitantes conforme ilustrado na estrutura a seguir:
 
-```text
+
+       ```text
              [TEMPO] (Fixo/Inalterável)
                /\
               /  \
              /    \
             /______\
-   [RECURSOS]      [ESCOPO] (Variável de Ajuste - reduzido sem prejuízo técnico)
- (indisponibilidade   (Sprint 6 adiada para o Projeto III)
-    temporária)
+   [RECURSOS]      [ESCOPO] 
+ (indisponibilidade  (Variável de Ajuste - reduzido sem prejuízo técnico)
+    temporária)      (Sprint 6 adiada para o Projeto III)
 
+      
 
-* **Adaptação de Cronograma:** O registro transparente de pausas forçadas e o cálculo de dias efetivos de desenvolvimento (15 dias vs. 29 dias de ciclo total com estagnação do desenvolvimento e atraso de início) evitam distorções e falsas interpretações nas métricas de produtividade reais da equipe. Esta readequação temporal e a respectiva mudança no planejamento macro de entregas foram formalmente registradas e documentadas sob o [versionamento 2.3 ](https://github.com/YeddaMC/ACHOU_Projeto_Interdisciplinar_2_GTI_5/wiki/5_Vers%C3%A3o-2.3-%E2%80%90-trade-off-sprint-5-%E2%80%90-cronograma)do ecossistema, garantindo a governança e o histórico de evolução do projeto frente às contingências.
