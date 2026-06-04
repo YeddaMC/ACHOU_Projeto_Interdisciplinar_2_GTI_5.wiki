@@ -12,10 +12,10 @@
 
 ## 5. ANÁLISE DE TRADE-OFF (GESTÃO DE CRISE)
 
-Em decorrência de força maior (questões severas de saúde de integrante da equipe com reflexos nas Sprints 4 e 5), o projeto sofreu um desequilíbrio temporário em sua restrição tripla. Para mitigar riscos e salvar os critérios de aceitação do MVP, a liderança aplicamos  as seguintes manobras de governança:
+Em decorrência de força maior (questões severas de saúde de integrante da equipe com reflexos nas Sprints 4 e 5), o projeto sofreu um desequilíbrio temporário em sua restrição tripla. Para mitigar riscos e salvar os critérios de aceitação do MVP, aplicamos  as seguintes manobras de governança:
 
-1. **Abandono de Escopo Não-Crítico:** A antiga Sprint 6 (Marketing, Redes Sociais e Monitoramento de Métricas) foi removida do escopo atual do Projeto Interdisciplinar II. Ela se provou o componente ideal para descarte por não possuir dependência técnica com o núcleo (core business) do software.
-2. **Dilatação de Tempo (Sprint 5):** O período técnico que seria focado no marketing foi fundido à Sprint 5. Com isso, a portabilidade Web ganhou mais duas semanas de prazo para absorver o impacto do imprevisto no desenvolvimento do projeto, garantindo qualidade na persistência do banco de dados e Cloudinary via browser.
+1. **Abandono de Escopo Não-Crítico:** A antiga Sprint 6 (Marketing, Redes Sociais e Monitoramento de Métricas) foi removida do escopo atual do Projeto Interdisciplinar II absorvendo o impacto custo/tempo pelo ajuste de escopo. Essa Sprint provou ser o componente ideal para se deslocar por não possuir dependência técnica com o núcleo (core business) do software.
+2. **Dilatação de Tempo (Sprint 5):** O período técnico que seria focado no marketing foi ocupado pela Sprint 5. Com isso, a portabilidade Web foi concluída mantendo a qualidade na persistência do banco de dados e Cloudinary via browser e mitigando os riscos relacionados a rejeição de instalação de apk e a falta de disponibilização para IOS.
 3. **Antecipação Acadêmica:** As janelas de homologação e fechamento (Defesa/Apresentação) foram mantidas íntegras, realinhando o calendário interno aos prazos de encerramento da instituição de ensino.
 
 ---
