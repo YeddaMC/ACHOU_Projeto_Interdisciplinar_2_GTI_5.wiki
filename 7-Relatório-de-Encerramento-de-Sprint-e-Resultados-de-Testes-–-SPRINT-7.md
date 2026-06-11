@@ -32,6 +32,13 @@ Cumprindo estritamente a *Definition of Done (DoD)* estabelecida para o fechamen
 * **Origem:** CT01 – Teste Multiplataforma (Web vs Mobile)
 * **Descrição do Erro:** Durante a renderização da interface responsiva em telas de pequeno porte (smartphones), a Navbar superior apresentava um acúmulo excessivo de ícones. Isso resultou em estrangulamento de layout, sobreposição de ícones e um claro desconforto de usabilidade (UX).
 * **Solução Implementada:** Desenvolvimento e injeção de um Custom Hook dedicado ao gerenciamento de viewport. O componente intercepta as dimensões da tela em tempo de execução e, para dispositivos móveis ou janelas reduzidas, desloca dinamicamente a barra de navegação e os ícones de ação para a parte inferior da interface (padrão Bottom Tab Navigation), otimizando a ergonomia e acessibilidade.
+* **Adicionalmente realizamos a _Otimização de Grid baseada em IHC:_**
+
+ Alteração do layout de listagem de 3 para 4 colunas justificados pelas:
+
+ **Lei de Hick** (que indica que a organização limpa reduz o tempo de tomada de decisão) e no
+
+ **Princípio da Proximidade da Gestalt** (que dita que elementos próximos são percebidos como um grupo unificado), reduzindo a sobrecarga cognitiva e otimizando a velocidade de escaneabilidade visual do usuário na busca por anúncios.
 * **Status:** 🟢 **Corrigido e Validado**
 
 ### BUG-02: Quebra de Fluxo de Navegação ao Favoritar (Autenticação)
