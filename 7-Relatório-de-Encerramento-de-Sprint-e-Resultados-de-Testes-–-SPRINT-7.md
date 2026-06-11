@@ -6,7 +6,7 @@
 * **Regime de Trabalho:** Presencial com apoio síncrono para validação cruzada
 * **Status Geral:** **CONCLUÍDA** 
 
-### 🎯 Objetivo de Negócio e Metas Técnicas
+### 🎯 Objetivo e Metas Técnicas
 O objetivo central desta sprint foi garantir a estabilidade, segurança e integridade multiplataforma do ecossistema do projeto. Após a consolidação do núcleo técnico de geolocalização e o encerramento do desenvolvimento da portabilidade na Sprint 5, este ciclo focou em homologar os critérios de aceitação.
 
 ---
@@ -56,4 +56,4 @@ Todos os requisitos para consolidação formal de "Pronto" foram rigorosamente s
 3. **Validação Cruzada:** A execução dos cenários de teste foi feita alternadamente pela equipe e usuários selecionados da massa de testes, reduzindo a possibilidade de  vícios de desenvolvimento.
 
 ---
-
+[IMAGENS](https://github.com/YeddaMC/ACHOU_Projeto_Interdisciplinar_2_GTI_5/wiki/7_-IMAGENS-SPRINT-7)
