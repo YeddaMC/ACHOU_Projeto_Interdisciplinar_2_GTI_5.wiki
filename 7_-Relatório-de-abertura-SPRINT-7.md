@@ -46,7 +46,7 @@ Para facilitar a rastreabilidade e o entendimento da execução do plano de test
 
 ## 🛡️ Definição de Pronto (Definition of Done - DoD)
 Para que os itens deste backlog sejam considerados formalmente "Concluídos" ao final do ciclo, eles deverão cumprir os seguintes requisitos:
-* Evidência de execução anexada (prints de tela, logs ou pequenos trechos de gravação).
-* Registro individual de bugs encontrados catalogados com nível de severidade na issue de rastreamento (individual por teste).
-* Matriz de Erros/Correções devidamente preenchida para compor o Relatório de Testes Final.
+* Evidência de correções anexada (prints de tela, logs ou pequenos trechos de gravação).
+* Registro individual de bugs encontrados.
+* Matriz de Erros/Correções devidamente preenchida para compor o Relatório de Testes.
 * Validação cruzada (um integrante executa o teste planejado por outro para evitar viés).
