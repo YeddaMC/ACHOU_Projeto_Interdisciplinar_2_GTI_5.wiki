@@ -38,11 +38,11 @@ Para garantir a qualidade e a integridade da entrega final, utilizamos três abo
 | **CT08** | Elaboração do Texto da Seção 5<br>*Abordagem: Redação Técnica* | Análise de Desempenho | Inserir e analisar os dados reais de fluxo através do Throughput acumulado de 88 tarefas e do comportamento das sprints. | Altíssima | ⬜ PENDENTE |
 | **CT09** | Elaboração do Texto da Seção 6<br>*Abordagem: Redação Técnica* | Ação Extensionista | Documentar as capacitações realizadas na comunidade de Pinhais, testes com usuários reais e o plano de sustentabilidade da aplicação. | Altíssima | ⬜ PENDENTE |
 | **CT10** | Elaboração do Texto da Seção 7<br>*Abordagem: Redação Técnica* | Conclusão e Referências | Apresentar a síntese das lições aprendidas, sugestões de trabalhos futuros e listar a bibliografia conforme as normas da ABNT. | Altíssima | ⬜ PENDENTE |
-| **CT11** | Produção do Vídeo Demonstrativo<br>*Abordagem: Gravação Audiovisual* | Demonstração Prática | Produzir o material em vídeo exibindo a jornada do usuário, o cadastro de anúncios, a moderação administrativa e a integração ao Looker Studio. | Alta | ⬜ PENDENTE |
-| **CT12** | Definição de Escopo da Defesa<br>*Abordagem: Planejamento Estratégico* | Alinhamento da Apresentação | Mapear os pontos de destaque do software que devem ser priorizados durante a fala dos integrantes do grupo. | Alta | ⬜ PENDENTE |
-| **CT13** | Preparação de Material<br>*Abordagem: Organização Técnica* | Repositório e Deploy | Organizar os links de produção, preparar o ambiente do banco de dados para consultas em tempo real e organizar os códigos fonte. | Alta | ⬜ PENDENTE |
+| **CT11** | Produção do Vídeo Demonstrativo<br>*Abordagem: Gravação Audiovisual* | Demonstração Prática | Produzir o material em vídeo exibindo a jornada do usuário, o cadastro de anúncios, a moderação administrativa e a disponibilização multiplataforma. | Alta | ⬜ PENDENTE |
+| **CT12** | Definição de Escopo da Defesa<br>*Abordagem: Planejamento Estratégico* | Alinhamento da Apresentação | Mapear os pontos de destaque do software que devem ser priorizados durante a fala das integrantes da equipe. | Alta | ⬜ PENDENTE |
+| **CT13** | Preparação de Material<br>*Abordagem: Organização Técnica* | Repositório - Build e Deploy | Organizar os links de produção, preparar o ambiente do banco de dados para consultas em tempo real. | Alta | ⬜ PENDENTE |
 | **CT14** | Desenvolvimento de Slides Auxiliares<br>*Abordagem: Design de Comunicação* | Suporte Visual | Construir a apresentação visual seguindo a ordem lógica do artigo para dar suporte à exposição oral para a banca. | Alta | ⬜ PENDENTE |
-| **CT15** | Estudo da Apresentação e Encerramento<br>*Abordagem: Simulação de Defesa* | Validação de Oratória | Realizar simulações de tempo da apresentação e certificar a conclusão da entrega do artigo final no ambiente institucional. | Alta | ⬜ PENDENTE |
+| **CT15** | Estudo da Apresentação e Encerramento<br>*Abordagem: Simulação de Defesa* | Validação de Oratória | Realizar simulações de tempo da apresentação (12 a 15 minutos) e certificar a conclusão da entrega do artigo final no ambiente institucional. | Alta | ⬜ PENDENTE |
 
 ## 🛡️ Definição de Pronto (Definition of Done - DoD)
 
@@ -52,4 +52,4 @@ Para que os itens deste backlog de encerramento sejam considerados formalmente "
 * Referências bibliográficas validadas e cruzadas com as citações inseridas ao longo do corpo do texto.
 * Arquivo do artigo técnico final gerado e exportado no formato exigido pelos orientadores.
 * Vídeo demonstrativo publicado em plataforma de compartilhamento de arquivos com permissão de acesso pública para os avaliadores.
-* Apresentação da defesa revisada e validada em relação ao tempo limite estipulado para a banca.(10')
+* Apresentação da defesa revisada e validada em relação ao tempo limite estipulado para a banca.(12'-15')
