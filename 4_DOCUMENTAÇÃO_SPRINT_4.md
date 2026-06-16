@@ -9,8 +9,7 @@
 
 
 ##  📋 Backlog da Sprint 
-Sprint 4_ duração 15 dias_ de 16 de abril até 30 de abril
-*Foco: Governança e moderação.*
+
 
 ### #27 - FLUXO DE MODERAÇÃO - Criar ação administrativa para aprovar/reprovar anúncio.
 * **Status:** ✅ Concluída
