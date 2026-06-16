@@ -25,25 +25,25 @@
 | 01/04 | equipe | 18:00-18:15 | Finalização da testes do crud ( gestão de anúncios) | Elaborar Relatório de Review | --- |
 
 **Consenso Técnico da Daily:**
-**Discussão:** Inviabilidade de testar sensores de GPS real em ambiente Web/Expo Go e custos de armazenamento de imagens no Firebase.  
-**Decisão:** O grupo optou pelo **Cloudinary** para garantir a otimização de imagens (incluindo formatos modernos como **WebP**) e gratuidade com bom limite de armazenamento, salvando no banco de dados a URL gerada após o upload. Implementamos backend para exclusão da imagem em caso de exclusão do anuncio. Para o GPS, decidiu-se realizar o SEED com coordenadas validadas à partir da opção de inserção do CEP para garantir a massa de dados, postergando o teste de uso do GPS.
+**Discussão:** Custos de armazenamento de imagens no Firebase.  
+**Decisão:** O grupo optou pelo **Cloudinary** para garantir a otimização de imagens (incluindo formatos modernos como **WebP**) e gratuidade com bom limite de armazenamento, salvando no banco de dados a URL gerada após o upload. Implementamos backend para exclusão da imagem em caso de exclusão do anuncio. 
 
 **Discussão:** O uso das regras de planos e campos obrigatórios nesse momento dificulta a etapa de testes.
 
-**Decisão:** Decidimos usar regras flexíveis permitindo campos em branco e ignorando diferença de níveis de usuário (planos) nessa teste. Estamos usando provisoriamente regras simplificadas para agilizar os testes de validação.
+**Decisão:** Decidimos usar regras flexíveis ignorando diferença de níveis de usuário (planos)- fase 3 monetização. Estamos usando provisoriamente regras simplificadas para agilizar os testes de validação.
 ---
 
 ### 2. Planeamento da Sprint 2
 **Frequência:** Quinzenal | **Foco:** Casos de Uso Críticos  
 **Sprint 2 - Projeto Achou!** | **Período:** 19/03/2026 a 02/04/2026  
-**Objetivo da Sprint:** Implementar o inventário de anúncios com inteligência geográfica e upload de mídia otimizada.
+**Objetivo da Sprint:** Implementar o inventário de anúncios com as coordenadas geográficas necessárias e upload de mídia otimizada.
 
 | ID | Tarefa / Requisito | Responsável | Início | Fim | Proposta de Solução (Detalhado) |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | RF12 | Coleção Anúncios e Cloudinary | Mary-Ana | 19/03 | 24/03 | Criar Schema no Firestore e integrar Cloudinary para armazenamento de URLs e otimização de imagens em WebP. |
 | CU07 | Criar Tela 6 (Cadastro) | YeddaMC | 24/03 | 30/03 | Interface de formulário com persistência de dados e telas de criação, visualização, edição e exclusão. |
 | RF02 | Captura de Geolocalização | Mary/Yedda | 27/03 | 31/03 | Integração com ViaCEP e Nominatim para converter CEP em Lat/Long criando os respectivos campos na coleção anúncios. |
-| SEED | Cadastro de Anúncios Reais | Mary-Ana | 31/03 | 01/04 | Inserção de anúncios reais no banco de dados para garantir massa crítica para validação de anúncios, criação de imagens e urls no DB, painel de gestão e testes de geolocalização. |
+| SEED | Cadastro de Anúncios Reais | Mary-Ana | 31/03 | 01/04 | Inserção de anúncios reais no banco de dados para garantir massa crítica para validação de anúncios, verficar o armazenamento  de imagens (Cloudnary) e  envio de urls no DB, painel de gestão e testes de geolocalização. |
 
 ---
 
