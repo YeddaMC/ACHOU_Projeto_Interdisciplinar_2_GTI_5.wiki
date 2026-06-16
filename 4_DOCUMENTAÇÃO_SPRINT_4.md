@@ -1,4 +1,4 @@
-# Análise de Revisão
+# 📝 Relatório da Sprint
 **Projeto:** ACHOU! App  
 **Sprint 4:** GOVERNANÇA E MODERAÇÃO  
 **Período:** 16/04/2026 a 30/04/2026  
@@ -6,20 +6,11 @@
 
 ---
 
-## 1. 📅 Registro de Diários
 
-| Data | Responsável | O que fiz? | O que farei hoje | Bloqueios |
-| :--- | :--- | :--- | :--- | :--- |
-| **17/04** | Equipe | Alinhamento técnico sobre consultas complexas NoSQL. | Criação de índices no Firestore. | Consultas complexas em banco não relacional. |
-| **22/04** | Equipe | **Reunião de Realinhamento:** Sessão estendida para ajuste de cronograma pós-pausa forçada. | Intensificar horas focadas para recuperação do tempo. | Pausa forçada no cronograma. |
-| **05/05** | YeddaMC | Implementação de lógica RBAC e Claims de Administrador. | Testes de fluxo de aprovação de anúncios. | Não. |
-| **08/05** | Mary Ana | UI do Painel Administrativo e telas de listagem de denúncias. | Integração com o backend de moderação. | Não. |
-| **12/05** | Equipe | Finalização dos testes e revisão dos fluxos de governança e moderação. | Preparar relatório de fechamento. | Não. |
 
----
-
-## 2. 📋 Itens da Iteração (Backlog da Sprint 4)
-*Foco: Implementar ferramentas de governança, moderação de conteúdo e gestão de denúncias.*
+##  📋 Backlog da Sprint 
+Sprint 4_ duração 15 dias_ de 16 de abril até 30 de abril
+*Foco: Governança e moderação.*
 
 ### #27 - FLUXO DE MODERAÇÃO - Criar ação administrativa para aprovar/reprovar anúncio.
 * **Status:** ✅ Concluída
@@ -59,7 +50,19 @@
 
 ---
 
-## 3. 📝 Relatório de Revisão e Retrospectiva
+##  📅 Registro de Diários
+
+| Data | Responsável | O que fiz? | O que farei hoje | Bloqueios |
+| :--- | :--- | :--- | :--- | :--- |
+| **17/04** | Equipe | Alinhamento técnico sobre consultas complexas NoSQL. | Criação de índices no Firestore. | Consultas complexas em banco não relacional. |
+| **22/04** | Equipe | **Reunião de Realinhamento:** Sessão estendida para ajuste de cronograma pós-pausa forçada. | Intensificar horas focadas para recuperação do tempo. | Pausa forçada no cronograma. |
+| **05/05** | YeddaMC | Implementação de lógica RBAC e Claims de Administrador. | Testes de fluxo de aprovação de anúncios. | Não. |
+| **08/05** | Mary Ana | UI do Painel Administrativo e telas de listagem de denúncias. | Integração com o backend de moderação. | Não. |
+| **12/05** | Equipe | Finalização dos testes e revisão dos fluxos de governança e moderação. | Preparar relatório de fechamento. | Não. |
+
+---
+
+##  📝 Relatório de Revisão 
 
 ### 3.1 Planejado vs. Realizado
 * **Total de Tarefas Planejadas:** 12
@@ -75,7 +78,8 @@
 * **Atribuição de Papéis via RBAC:** Implementação de controle de acesso baseado em funções (Role-Based Access Control) para segurança do painel administrativo.
 * **Otimização de Consultas NoSQL:** Resolução dos retornos dinâmicos através da criação de índices para consultas complexas relacionadas à moderação de denúncias e aprovação de anúncios.
 
-### 3.3 Análise Crítica: Dificuldades e Aprendizados
+### 📝 Retrospectiva
+* **3.3 Análise Crítica: Dificuldades e Aprendizados
 * **Dificuldades Encontradas:**
     * **Consultas Complexas em NoSQL:** O desafio de estruturar dados não relacionais para filtros dinâmicos de governança.
     * **Gestão de Tempo e Imprevistos:** Adaptação do fluxo de trabalho após uma pausa forçada que exigiu resiliência e foco extra para cumprir o cronograma das sprints.
