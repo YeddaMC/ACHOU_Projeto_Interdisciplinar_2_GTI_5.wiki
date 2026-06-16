@@ -33,17 +33,26 @@
 **Decisão:** Decidimos usar regras flexíveis ignorando diferença de níveis de usuário (planos)- fase 3 monetização. Estamos usando provisoriamente regras simplificadas para agilizar os testes de validação.
 ---
 
-### 2. Planeamento da Sprint 2
-**Frequência:** Quinzenal | **Foco:** Casos de Uso Críticos  
+
+
+### 2. Sprint Backlog 
+
 **Sprint 2 - Projeto Achou!** | **Período:** 19/03/2026 a 02/04/2026  
 **Objetivo da Sprint:** Implementar o inventário de anúncios com as coordenadas geográficas necessárias e upload de mídia otimizada.
 
-| ID | Tarefa / Requisito | Responsável | Início | Fim | Proposta de Solução (Detalhado) |
-| :--- | :--- | :--- | :--- | :--- | :--- |
-| RF12 | Coleção Anúncios e Cloudinary | Mary-Ana | 19/03 | 24/03 | Criar Schema no Firestore e integrar Cloudinary para armazenamento de URLs e otimização de imagens em WebP. |
-| CU07 | Criar Tela 6 (Cadastro) | YeddaMC | 24/03 | 30/03 | Interface de formulário com persistência de dados e telas de criação, visualização, edição e exclusão. |
-| RF02 | Captura de Geolocalização | Mary/Yedda | 27/03 | 31/03 | Integração com ViaCEP e Nominatim para converter CEP em Lat/Long criando os respectivos campos na coleção anúncios. |
-| SEED | Cadastro de Anúncios Reais | Mary-Ana | 31/03 | 01/04 | Inserção de anúncios reais no banco de dados para garantir massa crítica para validação de anúncios, verficar o armazenamento  de imagens (Cloudnary) e  envio de urls no DB, painel de gestão e testes de geolocalização. |
+
+| Tarefa / Requisito | Responsável | Início | Fim | Proposta de Solução (Detalhado) |
+| :--- | :--- | :--- | :--- | :--- |
+| **Modelagem do Schema Firestore** | Mary-Ana | 19/03 | 21/03 | Definição dos campos da Coleção Anúncios (Título, descrição, telefone, CEP, array de mídias, status e geolocalização (lat-long-geohash...)). |
+| **Integração Cloudinary SDK** | Mary-Ana | 21/03 | 23/03 | Configuração da conta e das credenciais do projeto, criação do fluxo de upload via API . |
+| **Vincular URL da Mídia ao DB** | Mary-Ana | 23/03 | 24/03 | Implementar lógica para capturar o retorno do Cloudinary e persistir apenas a string da URL na coleção do Firestore. |
+| **Layout do Formulário (Tela 6)** | YeddaMC | 24/03 | 26/03 | Construção da UI do formulário de cadastro de anúncio respeitando o guia de estilos do projeto. |
+| **CRUD do Anúncio (Front-end)** | YeddaMC | 26/03 | 28/03 | Implementar as visões de Detalhes, Edição e botão de Exclusão (com acionamento do gatilho de limpeza de imagem). |
+| **Lógica de Limpeza de Mídia** | YeddaMC | 28/03 | 30/03 | Implementar a chamada de API de exclusão (Destroy) no Cloudinary quando o anúncio correspondente for deletado. |
+| **Integração da API ViaCEP** | Mary/Yedda | 27/03 | 29/03 | Criar função de gatilho no campo CEP para buscar dados de rua, bairro e cidade de forma automática. |
+| **Geocodificação via Nominatim** | Mary/Yedda | 29/03 | 31/03 | Enviar dados de endereço gerados para a API Nominatim e extrair a Latitude/Longitude em tempo de cadastro. |
+| **Preparação e Scripts de Script SEED** | Mary-Ana | 31/03 | 01/04 | Coleta de dados reais de 10 estabelecimentos locais com coordenadas pré-validadas e execução do script de carga no banco. |
+| **Homologação e Testes de Geolocalização** | Mary-Ana | 01/04 | 01/04 | Validar se os anúncios inseridos pelo seed estão retornando as distâncias corretas em relação à coordenada central de testes. |
 
 ---
 
@@ -57,7 +66,7 @@
 * **Justificativa de Pendências:** Embora as tarefas técnicas tenham sido concluídas, o teste de localização do usuário via GPS não foi realizado e foi postergado. A justificativa deve-se à impossibilidade técnica de validar sensores de GPS real em ambiente Expo Go ou Web. Para a realização deste teste, será necessário realizar a build do projeto e gerar o APK para instalação e validação em hardware real.
 
 **3.2. Métricas de Esforço e Entrega**
-* **Total de Horas Trabalhadas (Equipe):** 24 horas (Sendo 10h de programação focada de cada membro, totalizando 20h, somadas a 4h de discussão conjunta e remodelagem de cronograma e sprints para gestão de tempo e organização no cumprimento dos prazos acadêmicos).
+* **Total de Horas Trabalhadas (Equipe):** 24 horas (Sendo 10h de programação focada de cada membro, totalizando 20h, somadas a 4h de discussão conjunta, remodelagem de cronograma e sprints para gestão de tempo e organização no cumprimento dos prazos acadêmicos) e versionamento.
 * **Nº de Entregas Semanais Realizadas:** 2 (Estrutura de DB/Cloudinary e Telas de criação, visualização, edição e exclusão do anúncio).
 * **Síntese das Dailys:** A equipe decidiu substituir o armazenamento pago do Firebase pelo Cloudinary para permitir a otimização automática de imagens em WebP, garantindo gratuidade com bom limite de armazenamento e requisições. Além disso, decidiu-se realizar o SEED com coordenadas validadas externamente para garantir a massa de dados, postergando o teste de uso do GPS.
 
@@ -70,4 +79,4 @@
 
 **Lições Aprendidas:**
 * **Eficiência de Dados:** A utilização de URLs geradas pós-upload no banco de dados demonstrou ser uma prática excelente para economizar recursos de processamento e simplificar o consumo de mídia pelo front-end.
-* **Gestão de Metodologia:** Compreensão de que ferramentas de gestão precisam de momentos dedicados para atualização, de forma que não fragmentem o raciocínio lógico e quebrem o fluxo durante o desenvolvimento técnico. E que precisamos desenvolver o hábito de manter anotações durante a tomada de decisões já que durante o desenvolvimento temos encontrado dúvidas técnicas que não são previamente conhecidas.
+* **Documentação:** Precisamos desenvolver o hábito de manter anotações durante a tomada de decisões já que durante o desenvolvimento temos encontrado dúvidas técnicas que não são previamente conhecidas.
