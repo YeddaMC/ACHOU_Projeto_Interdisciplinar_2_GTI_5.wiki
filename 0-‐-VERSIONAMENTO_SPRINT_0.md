@@ -24,10 +24,10 @@ O **Project Backlog** consolida o escopo total do sistema **ACHOU!**, separando 
 | | | US02 | Login para segurança e acesso aos dados. | Altíssima |
 | | F2 - Gestão Perfil | US10 | Gerenciar perfil, editar info e foto. | Alta |
 | **E2 - Localiz.** | F3 - Busca | US03 | Buscar serviços por proximidade (15 min). | Altíssima |
-| | F4 - Geoloc. | US04 | Indicar endereço para gerar coordenadas GPS. | Alta |
-| **E3 - Interação**| F5 - Comunicação | US05 | Visualizar detalhes e clicar para WhatsApp. | Alta |
-| | F6 - Engajamento | US07 | Favoritar anúncios para acesso rápido. | Média |
-| **E4 - Seguran.**| F7 - Moderação | US08 | Gerenciar denúncias de conteúdo inadequado. | Média |
+| | F4 - Geoloc. | US04 | Capturar localização para gerar coordenadas e aplicar filtros e calculos de distancia. | Alta |
+| **E3 - Interação**| F5 - Comunicação | US05 | Visualizar detalhes, redes sociais, acessar rota e contatar pelo WhatsApp. | Alta |
+| | F6 - Engajamento | US07 | Favoritar anúncios e armazenar favoritos para acesso rápido. | Média |
+| **E4 - Seguran.**| F7 - Moderação | US08 | Publico só anúncio aprovado. Denunciar conteúdo impróprio. Gerenciar publicações e denúncias. | Média |
 | **E5 - Futuro** | F8 - Monetização | US06 | Contratar planos para recursos extras. | Futuro |
 | | F9 - Customiz. | US09 | Alternar entre modo claro e escuro. | Baixa |
 
@@ -37,7 +37,7 @@ O **Project Backlog** consolida o escopo total do sistema **ACHOU!**, separando 
 
 ### SPRINT 1: Infraestrutura e Identidade
 * **Foco:** Setup e Cadastro de Usuários.
-* **Tarefas:** Setup React Native + Firebase; Coleção "Users"; Implementar CU01, CU02 e CU03.
+* **Tarefas:** Setup React Native + Firebase; Coleção "Users"; 
 * **Entrega:** Ambiente configurado e sistema de perfis funcional.
 
 ### SPRINT 2: Preparação para o Core Business
@@ -47,12 +47,12 @@ O **Project Backlog** consolida o escopo total do sistema **ACHOU!**, separando 
 
 ### SPRINT 3: Entrega do Core Business
 * **Foco:** O Coração do App.
-* **Tarefas:** Implementar CU04 (Motor de Busca); CU05 (Detalhes); CU06 (WhatsApp).
+* **Tarefas:** Implementar georreferenciamento conectando usuários e comércio local.
 * **Entrega:** Busca por proximidade funcional e conversão em contato.
 
 ### SPRINT 4: Engajamento e Gestão
 * **Foco:** Retenção e Modelo de Negócio.
-* **Tarefas:** Implementar CU08 (Favoritos); CU11 (Denúncia); CU10 (Painel Gestão); CU09 (Lógica Planos).
+* **Tarefas:** Implementar  (Favoritos);  (Denúncia); CU10 (Painel Gestão); CU09 (Lógica Planos).
 * **Entrega:** Ferramentas de controle para o anunciante e segurança.
 
 ### SPRINT 5: Governança e Refinamento
