@@ -10,7 +10,7 @@
 ---
 
 ## 1. Resumo Executivo da Sprint 5
-* **Período da Sprint:** 14/05/2026 a 31/05/2026 (Duração regular prevista de 15 dias (entrega original para 28 de maio) atraso de 3 dias. Janela temporal alterada).
+* **Período da Sprint:** Período: 30/Abril a 14/Maio e de 14/Maio a 28/Maio. --- (Janela temporal expandida, absorvendo o período da Sprint 6).
 * **Objetivo da Sprint:** Portabilidade (RN-WEB) — Assegurar a portabilidade multiplataforma com React Native Web, reaproveitamento de lógica e deploy estável em ambiente de produção.
 * **Status Geral:** Atrasado / Protelado (Gestão de Desfalques, Restrição Tripla e Replanejamento_ Versionamento V2.3)
 
@@ -20,19 +20,21 @@
 
 ---
 
-## 2. Indicadores de Produtividade (Métricas de Fluxo)
 
-### 2.1. Métricas de Tempo (Médias da Sprint 5)
-* **Response Time (Tempo de Resposta):** 14 dias.
-  * *Análise:* Tempo médio que as tarefas técnicas da Sprint 5 aguardaram estáticas no Backlog, correspondendo ao período de 30 de abril a 14 de maio em que a sprint ficou suspensa devido às contingências de saúde na equipe.
-* **Cycle Time (Tempo de Ciclo):** 17 dias.
-  * *Análise:* Tempo médio em que as tarefas permaneceram em desenvolvimento ativo. O fluxo iniciou na janela real em 14 de maio e englobou os 14 dias previstos de execução somados a 3 dias adicionais (finalizando em 31 de maio) necessários para mitigar erros de plataforma e concluir a automação do pipeline de CI/CD.
-* **Lead Time (Tempo de Entrega):** 31 dias.
-  * *Análise:* O ciclo completo da Sprint 5. Tempo total decorrido desde a data prevista para a largada original da sprint (30 de abril) até a entrega final homologada em ambiente de produção no dia 31 de maio, capturando o impacto somado do período de suspensão e dos 17 dias de execução ativa.
+
+## 2. Indicadores de Produtividade (Métricas de Fluxo - Kanban)
+
+### 2.1. Métricas de Tempo (Sprint 5)
+* **Queue Time / Wait Time (Tempo de Espera em Fila):** 15 dias.
+  * *Análise:* Tempo médio que as tarefas técnicas da Sprint 5 aguardaram estáticas no Backlog, correspondendo ao primeiro bloco da janela temporal (30 de abril a 14 de maio) em que o desenvolvimento ficou suspenso devido às contingências de saúde na equipe.
+* **Cycle Time (Tempo de Ciclo):** 15 dias.
+  * *Análise:* Tempo médio em que as tarefas permaneceram em desenvolvimento ativo. O fluxo de engenharia iniciou na janela real em 14 de maio e consumiu os 14 dias corridos de execução focada para a portabilidade e adaptação do ecossistema para React Native Web, encerrando-se em 28 de maio.
+* **Lead Time (Tempo de Entrega):** 30 dias.
+  * *Análise:* O ciclo completo da Sprint 5. Tempo total decorrido desde o ponto de compromisso original (30 de abril) até a entrega final homologada (28 de maio), capturando o impacto somado dos 15 dias de suspensão regulamentar e dos 15 dias de execução ativa.
 
 ### 2.2. Métrica de Volume (Capacidade)
 * **Throughput (Vazão):** 8 tarefas concluídas.
-  * *Análise:* Volume total de tarefas de infraestrutura e engenharia de software que atingiram a "Definição de Pronto" (Definition of Done - DoD) e foram integradas com sucesso ao ambiente de produção durante os 17 dias de desenvolvimento ativo desta sprint.
+  * *Análise:* Volume total de tarefas de infraestrutura e engenharia de software que atingiram a "Definição de Pronto" (Definition of Done - DoD) e foram integradas com sucesso ao ambiente de produção durante os 14 dias de desenvolvimento ativo desta sprint.
 
 ---
 
@@ -43,23 +45,22 @@
 * **Tarefas Concluídas (Throughput):** 8
 * **Taxa de Conclusão:** 100%
 
-* **Análise de Rastreabilidade do Escopo:** O mapeamento de rastreabilidade foi consolidado através da conclusão integral das 8 issues técnicas registradas no repositório para esta iteração:
+* **Análise de Rastreabilidade do Escopo:** O mapeamento de rastreabilidade foi consolidado através da conclusão integral das 8 issues técnicas registradas no repositório para compor o backlog da sprint:
 
-Itens da Iteração (Backlog da Sprint 5)
+* **Backlog da Sprint 
 
-Foco: Assegurar a portabilidade multiplataforma (React Native Web), reaproveitamento de lógica e deploy estável em ambiente de navegação.
+Meta: Assegurar a portabilidade multiplataforma , reaproveitamento total de frontend e backend com build rn web e deploy estável em ambiente de navegação.
 
-* **#45 - CONFIGURAÇÃO E CONSTRUÇÃO (RN-WEB)** Status: ✅ Concluída  
+* **#45 - BUILD-CONFIGURAÇÃO E CONSTRUÇÃO (RN-WEB)** Status: ✅ Concluída  
 * **#47 - INFRAESTRUTURA  E DEPLOY STRATEGY** Status: ✅ Concluída  
-* **#48 - ADR & DOCUMENTAÇÃO TÉCNICA** Status: ✅ Concluída  
+* **#48 - ANÁLISES TÉCNICA** Status: ✅ Concluída  
 * **#49 - RETROSPECTIVA** Status: ✅ Concluída  
-* **#50 - DIÁRIO** Status: ✅ Concluída  
-* **#51 - ANÁLISE** Status: ✅ Concluída  
-* **#52 - comportamento web e configurações de visualização** Status: ✅ Concluída  
-* **#53 - AÇÕES - IMPLEMENTAÇÃO - PUBLICAÇÃO** Status: ✅ Concluída  
+* **#50 - REVIEW** Status: ✅ Concluída  
+* **#51 - WORKFLOW AUTOMAÇAO CD/CI ** Status: ✅ Concluída  
+* **#52 - comportamento web UX e UI ** Status: ✅ Concluída  
+* **#53 - DISPONIBILIZAÇÃO DA PUBLICAÇÃO** Status: ✅ Concluída  
 
 
-* **Justificativa de Desvios (Análise de Cycle Time por Task):** Embora o Throughput nominal tenha atingido 100% das entregas previstas, a análise cruzada dos dados aponta um desvio na métrica de tempo, onde o Cycle Time planejado para a quinzena estendeu-se em 3 dias adicionais (totalizando 17 dias ativos). Com base nos registros técnicos das frentes de trabalho, o gargalo concentrou-se especificamente nas tarefas #47 e #53. O build web isolado (#45) operou de forma acelerada, mas o deploy inicial em produção quebrou devido às restrições de roteamento dinâmico (erros 404) encontradas no GitHub Pages. Isso exigiu um esforço emergencial para a migração completa do ambiente de hospedagem para o Cloudflare, além do tempo necessário para configurar o pipeline automatizado via GitHub Actions e realizar o isolamento seguro de chaves de API em Secrets. Portanto, as tarefas de infraestrutura e publicação absorveram o maior peso de esforço da equipe, justificando o prolongamento do ciclo ativo até o dia 31 de maio.
 
 ### 3.2. Eficiência e Esforço
 * **Total de Horas Trabalhadas (Equipe):** 40 horas (Contabilizando apenas as horas focadas trabalhadas nos 15 dias de desenvolvimento ativo).
@@ -67,9 +68,9 @@ Foco: Assegurar a portabilidade multiplataforma (React Native Web), reaproveitam
 * **Relação Horas/Throughput:** 5 horas por tarefa. Média de horas de esforço necessário para pesquisar, programar, testar e publicar cada tarefa técnica.
 
 * **Distribuição Proporcional do Esforço:**
-  * **Estudos e Decisões Técnicas (Aproximadamente 50% / 20 horas):** Fase dedicada à pesquisa sobre a arquitetura do React Native Web, mecanismos de conversão/tradução/agrupamento (compilação/transpilação) e comportamento estrutural de SPAs (Single Page Applications).
+  * **Estudos e Decisões Técnicas (Aproximadamente 50% / 20 horas):** Fase dedicada à estudo de documentação técnica, pesquisa sobre a arquitetura do React Native Web, mecanismos de conversão/tradução/agrupamento (compilação/transpilação) e comportamento estrutural de SPAs (Single Page Applications).
   * **Build Web (Aproximadamente 5% / 2 horas):** Processo automatizado e ágil de compilação do ecossistema.
-  * **Deploy, Infraestrutura e Segurança (Aproximadamente 45% / 18 horas):** Absorvido por vários ciclos de exportação, publicação, despublicação e ajustes finos de infraestrutura para mitigar erros de plataforma.
+  * **Deploy, Infraestrutura e Segurança (Aproximadamente 45% / 18 horas):** Absorvido por vários ciclos de exportação, publicação, despublicação e ajustes finos de infraestrutura para mitigar erros de plataforma e melhorias de UI.
 
 ---
 
@@ -93,7 +94,7 @@ A equipe concentrou 100% da capacidade operacional restante dos 15 dias úteis d
 
 ### 4.3. Lições Aprendidas na Gestão do Fluxo
 
-* **Adaptação de Cronograma:** O registro transparente de pausas forçadas e o cálculo de dias efetivos de desenvolvimento (15 dias vs. 29 dias de ciclo total com estagnação do desenvolvimento e atraso de início) evitam distorções e falsas interpretações nas métricas de produtividade reais da equipe. Esta readequação temporal e a respectiva mudança no planejamento macro de entregas foram formalmente registradas e documentadas sob o [versionamento 2.3 ](https://github.com/YeddaMC/ACHOU_Projeto_Interdisciplinar_2_GTI_5/wiki/5_Vers%C3%A3o-2.3-%E2%80%90-trade-off-sprint-5-%E2%80%90-cronograma)do ecossistema, garantindo a governança e o histórico de evolução do projeto frente às contingências.
+* **Adaptação de Cronograma:** O registro transparente de pausas forçadas e o cálculo de dias efetivos de desenvolvimento (15 dias vs. 30 dias de ciclo total com estagnação do desenvolvimento e atraso de início) evitam distorções e falsas interpretações nas métricas de produtividade reais da equipe. Esta readequação temporal e a respectiva mudança no planejamento macro de entregas foram formalmente registradas e documentadas sob o [versionamento 2.3 ](https://github.com/YeddaMC/ACHOU_Projeto_Interdisciplinar_2_GTI_5/wiki/5_Vers%C3%A3o-2.3-%E2%80%90-trade-off-sprint-5-%E2%80%90-cronograma)do ecossistema, garantindo a governança e o histórico de evolução do projeto frente às contingências.
 
 * **Gerenciamento de Crise:** Projetos de software precisam saber operar a Restrição Tripla e manter a qualidade na entrega de valor. Adiar uma entrega futura periférica (Sprint 6) protege a integridade e estabilidade da infraestrutura central que está sendo entregue na Sprint 5 e reequilibra o vetor do projeto, restabelecendo a estabilidade e a governança entre as restrições conflitantes conforme ilustrado na estrutura a seguir:
 
