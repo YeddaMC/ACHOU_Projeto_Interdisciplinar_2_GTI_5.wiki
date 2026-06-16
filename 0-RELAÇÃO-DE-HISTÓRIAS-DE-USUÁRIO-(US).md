@@ -11,7 +11,7 @@
 | **US07** | Eu, como usuário, quero anunciar o meu negócio e poder ter o controle das minhas publicações. | T6 - Cadastro de Negócio |
 | **US08** | Eu, como usuário, quero visualizar detalhes do negócio e clicar para iniciar contato via WhatsApp. | T4 - Detalhes do Negócio |
 | **US09** | Eu, como usuário, quero favoritar anúncios para ter acesso rápido aos serviços de meu interesse. | T9 - Favoritos |
-| **US10** | Eu, como usuário, quero anunciar conteúdos inadequados para garantir a segurança da plataforma. | T10 - Denúncias |
+| **US10** | Eu, como usuário, quero denunciar conteúdos inadequados para garantir a segurança da plataforma. | T10 - Denúncias |
 | **US11** | Eu, como usuário, quero alternar entre modo claro e escuro para personalizar minha experiência visual . | T5 - Perfil / Configurações |
 | **US12** | Eu, como usuário, quero gerenciar meu perfil para editar minhas informações ou excluir meus dados em conformidade com a LGPD. | T5 - Perfil / Configurações |
 | **US13** | Eu, como usuário, quero conhecer as políticas de privacidade (Dispensa Login). | T12 - Políticas de Privacidade |
