@@ -31,7 +31,7 @@
 **Sprint 1 - [ACHOU!]** **Período:** 06/MARÇO/2026 a 19/MARÇO/2026  
 **Objetivo da Sprint:** Implementar o setup técnico, o sistema de cadastro e login, gestão de perfil e validar a arquitetura de dados através da modelagem conceitual e lógica em conformidade com os requisitos da governança do projeto.
 
-### Itens da Iteração
+### Itens da Iteração (Backlog da Sprint)
 
 | ID | Tarefa / Requisito | Responsável | Início | Fim | Proposta de Solução |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -39,9 +39,5 @@
 | **RNF** | Setup de Infraestrutura | Mary | 05/03 | 07/03 | Integração com Firebase (Auth e Firestore). (2h) |
 | **RNF01** | Componentes Globais (Layout) | Mary/Yedda | 05/03 | 09/03 | Criação de componentes reutilizáveis (Navbar, Footer,...) para padronização visual das interfaces. (4h) |
 | **RNF01** | Arquitetura de Navegação | Yedda | 05/03 | 07/03 | Implementação do arquivo Navigation.tsx utilizando React Navigation (Stack Navigator). (1h) |
-| **RF01/CU01** | Cadastro de Perfil / Conta | Yedda | 10/03 | 12/03 | Implementação das telas T1(inicial) e T2(cadastro) em React Native. (2h) |
-| **RF01/CU01** | Cadastro de Perfil / Firebase | Mary | 10/03 | 12/03 | T2(cadastro) Integração com Firebase Auth para criação de credenciais e captura de dados. (3h) |
-| **RF02/CU02** | Autenticação e Login | Mary/Yedda | 10/03 | 12/03 | Implementação da tela T3(login) com validação de credenciais via Firebase Auth. (4h) |
-| **RF01/CU03** | Gerenciar Perfil (Identidade) | Mary/Yedda | 10/03 | 15/03 | Desenvolvimento da tela T5(perfil) e visualização de dados básicos no Firestore. (5h) |
 | **APS1** | Modelagem de Dados NoSQL | Mary/Yedda | 14/03 | 16/03 | Elaboração de diagrama conceitual e lógico para Firebase baseada na referência NoCodeStartup. (6h) |
-| **APS1** | Versionamento | Mary | 19/03 | 19/
+| **APS1** | Versionamento | Mary | 19/03 | 19/03 | Ajustes finais, documentação do modelo NoSQL e versionamento do repositório. (2h) |
